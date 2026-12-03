@@ -44,6 +44,7 @@ Billings,38007,10,"Total, all industries",2025,2,65,384.0,563.0,780.0,575.7,6417
 Billings,38007,10,"Total, all industries",2025,3,68,826.0,832.0,684.0,780.7,10809066.0,False
 Billings,38007,10,"Total, all industries",2025,4,69,524.0,406.0,436.0,455.3,7556017.0,False
 Billings,38007,10,"Total, all industries",2026,1,69,354.0,330.0,348.0,344.0,5357410.0,False
+Billings,38007,10,"Total, all industries",2026,2,72,740.0,1104.0,1465.0,1103.0,21020651.0,False
 Billings,38007,1026,Leisure and hospitality,2015,1,13,94.0,88.0,99.0,93.7,874877.0,False
 Billings,38007,1026,Leisure and hospitality,2015,2,14,135.0,209.0,432.0,258.7,1375071.0,False
 Billings,38007,1026,Leisure and hospitality,2015,3,13,511.0,512.0,451.0,491.3,3173860.0,False
@@ -89,6 +90,7 @@ Billings,38007,1026,Leisure and hospitality,2025,2,12,174.0,316.0,515.0,335.0,31
 Billings,38007,1026,Leisure and hospitality,2025,3,11,561.0,534.0,400.0,498.3,6680262.0,False
 Billings,38007,1026,Leisure and hospitality,2025,4,11,242.0,164.0,159.0,188.3,2552698.0,False
 Billings,38007,1026,Leisure and hospitality,2026,1,11,139.0,138.0,147.0,141.3,2194020.0,False
+Billings,38007,1026,Leisure and hospitality,2026,2,11,195.0,322.0,532.0,349.7,3471679.0,False
 Billings,38007,72,Accommodation and food services,2015,1,10,,,,,,True
 Billings,38007,72,Accommodation and food services,2015,2,11,,,,,,True
 Billings,38007,72,Accommodation and food services,2015,3,10,,,,,,True
@@ -134,6 +136,7 @@ Billings,38007,72,Accommodation and food services,2025,2,9,,,,,,True
 Billings,38007,72,Accommodation and food services,2025,3,9,,,,,,True
 Billings,38007,72,Accommodation and food services,2025,4,9,,,,,,True
 Billings,38007,72,Accommodation and food services,2026,1,9,,,,,,True
+Billings,38007,72,Accommodation and food services,2026,2,9,,,,,,True
 Billings,38007,721,Accommodation,2015,1,2,,,,,,True
 Billings,38007,721,Accommodation,2015,2,2,,,,,,True
 Billings,38007,721,Accommodation,2015,3,2,,,,,,True
@@ -179,6 +182,7 @@ Billings,38007,721,Accommodation,2025,2,2,,,,,,True
 Billings,38007,721,Accommodation,2025,3,2,,,,,,True
 Billings,38007,721,Accommodation,2025,4,2,,,,,,True
 Billings,38007,721,Accommodation,2026,1,2,,,,,,True
+Billings,38007,721,Accommodation,2026,2,2,,,,,,True
 Billings,38007,722,Food services and drinking places,2015,1,8,15.0,11.0,16.0,14.0,45967.0,False
 Billings,38007,722,Food services and drinking places,2015,2,9,37.0,26.0,60.0,41.0,151761.0,False
 Billings,38007,722,Food services and drinking places,2015,3,8,83.0,85.0,60.0,76.0,370557.0,False
@@ -224,6 +228,7 @@ Billings,38007,722,Food services and drinking places,2025,2,7,,,,,,True
 Billings,38007,722,Food services and drinking places,2025,3,7,,,,,,True
 Billings,38007,722,Food services and drinking places,2025,4,7,,,,,,True
 Billings,38007,722,Food services and drinking places,2026,1,7,,,,,,True
+Billings,38007,722,Food services and drinking places,2026,2,7,,,,,,True
 Bowman,38011,10,"Total, all industries",2015,1,180,1451.0,1443.0,1420.0,1438.0,16651725.0,False
 Bowman,38011,10,"Total, all industries",2015,2,180,1441.0,1479.0,1514.0,1478.0,16078502.0,False
 Bowman,38011,10,"Total, all industries",2015,3,179,1539.0,1570.0,1475.0,1528.0,17538963.0,False
@@ -269,6 +274,7 @@ Bowman,38011,10,"Total, all industries",2025,2,181,1123.0,1238.0,1386.0,1249.0,1
 Bowman,38011,10,"Total, all industries",2025,3,181,1393.0,1360.0,1332.0,1361.7,24853119.0,False
 Bowman,38011,10,"Total, all industries",2025,4,180,1278.0,1183.0,1137.0,1199.3,21517297.0,False
 Bowman,38011,10,"Total, all industries",2026,1,180,1068.0,1100.0,1090.0,1086.0,15027202.0,False
+Bowman,38011,10,"Total, all industries",2026,2,201,1132.0,1128.0,1149.0,1136.3,15829115.0,False
 Bowman,38011,1026,Leisure and hospitality,2015,1,21,132.0,140.0,137.0,136.3,322217.0,False
 Bowman,38011,1026,Leisure and hospitality,2015,2,22,153.0,165.0,167.0,161.7,423969.0,False
 Bowman,38011,1026,Leisure and hospitality,2015,3,23,174.0,177.0,164.0,171.7,443856.0,False
@@ -314,6 +320,7 @@ Bowman,38011,1026,Leisure and hospitality,2025,2,18,100.0,101.0,108.0,103.0,4836
 Bowman,38011,1026,Leisure and hospitality,2025,3,18,100.0,102.0,88.0,96.7,510051.0,False
 Bowman,38011,1026,Leisure and hospitality,2025,4,18,91.0,91.0,87.0,89.7,517638.0,False
 Bowman,38011,1026,Leisure and hospitality,2026,1,18,94.0,95.0,91.0,93.3,394480.0,False
+Bowman,38011,1026,Leisure and hospitality,2026,2,20,105.0,115.0,124.0,114.7,537468.0,False
 Bowman,38011,72,Accommodation and food services,2015,1,17,122.0,130.0,127.0,126.3,300000.0,False
 Bowman,38011,72,Accommodation and food services,2015,2,18,138.0,148.0,148.0,144.7,380347.0,False
 Bowman,38011,72,Accommodation and food services,2015,3,19,156.0,159.0,146.0,153.7,389817.0,False
@@ -359,6 +366,7 @@ Bowman,38011,72,Accommodation and food services,2025,2,14,,,,,,True
 Bowman,38011,72,Accommodation and food services,2025,3,14,86.0,90.0,76.0,84.0,428869.0,False
 Bowman,38011,72,Accommodation and food services,2025,4,14,74.0,76.0,79.0,76.3,442479.0,False
 Bowman,38011,72,Accommodation and food services,2026,1,14,80.0,79.0,82.0,80.3,349949.0,False
+Bowman,38011,72,Accommodation and food services,2026,2,16,90.0,100.0,104.0,98.0,473041.0,False
 Bowman,38011,721,Accommodation,2015,1,5,28.0,26.0,23.0,25.7,74436.0,False
 Bowman,38011,721,Accommodation,2015,2,5,25.0,28.0,29.0,27.3,81233.0,False
 Bowman,38011,721,Accommodation,2015,3,6,59.0,62.0,58.0,59.7,156106.0,False
@@ -404,6 +412,7 @@ Bowman,38011,721,Accommodation,2025,2,5,,,,,,True
 Bowman,38011,721,Accommodation,2025,3,5,44.0,46.0,42.0,44.0,285627.0,False
 Bowman,38011,721,Accommodation,2025,4,5,40.0,41.0,39.0,40.0,294491.0,False
 Bowman,38011,721,Accommodation,2026,1,5,36.0,33.0,34.0,34.3,183745.0,False
+Bowman,38011,721,Accommodation,2026,2,6,35.0,39.0,42.0,38.7,257317.0,False
 Bowman,38011,722,Food services and drinking places,2015,1,12,94.0,104.0,104.0,100.7,225564.0,False
 Bowman,38011,722,Food services and drinking places,2015,2,13,113.0,120.0,119.0,117.3,299114.0,False
 Bowman,38011,722,Food services and drinking places,2015,3,13,97.0,97.0,88.0,94.0,233711.0,False
@@ -449,6 +458,7 @@ Bowman,38011,722,Food services and drinking places,2025,2,9,47.0,49.0,50.0,48.7,
 Bowman,38011,722,Food services and drinking places,2025,3,9,42.0,44.0,34.0,40.0,143242.0,False
 Bowman,38011,722,Food services and drinking places,2025,4,9,34.0,35.0,40.0,36.3,147988.0,False
 Bowman,38011,722,Food services and drinking places,2026,1,9,44.0,46.0,48.0,46.0,166204.0,False
+Bowman,38011,722,Food services and drinking places,2026,2,10,55.0,61.0,62.0,59.3,215724.0,False
 Butte (SD),46019,10,"Total, all industries",2015,1,353,2212.0,2185.0,2223.0,2206.7,17604248.0,False
 Butte (SD),46019,10,"Total, all industries",2015,2,359,2201.0,2257.0,2272.0,2243.3,17424748.0,False
 Butte (SD),46019,10,"Total, all industries",2015,3,354,2323.0,2322.0,2237.0,2294.0,18844262.0,False
@@ -494,6 +504,7 @@ Butte (SD),46019,10,"Total, all industries",2025,2,457,2315.0,2335.0,2395.0,2348
 Butte (SD),46019,10,"Total, all industries",2025,3,453,2396.0,2426.0,2358.0,2393.3,28130235.0,False
 Butte (SD),46019,10,"Total, all industries",2025,4,450,2369.0,2369.0,2331.0,2356.3,30977312.0,False
 Butte (SD),46019,10,"Total, all industries",2026,1,448,2294.0,2277.0,2350.0,2307.0,28543371.0,False
+Butte (SD),46019,10,"Total, all industries",2026,2,445,2379.0,2409.0,2470.0,2419.3,29123473.0,False
 Butte (SD),46019,1026,Leisure and hospitality,2015,1,32,259.0,264.0,264.0,262.3,808219.0,False
 Butte (SD),46019,1026,Leisure and hospitality,2015,2,34,272.0,310.0,321.0,301.0,967468.0,False
 Butte (SD),46019,1026,Leisure and hospitality,2015,3,34,382.0,389.0,328.0,366.3,1368402.0,False
@@ -539,6 +550,7 @@ Butte (SD),46019,1026,Leisure and hospitality,2025,2,43,340.0,360.0,386.0,362.0,
 Butte (SD),46019,1026,Leisure and hospitality,2025,3,40,393.0,394.0,356.0,381.0,2157841.0,False
 Butte (SD),46019,1026,Leisure and hospitality,2025,4,39,350.0,333.0,311.0,331.3,1920679.0,False
 Butte (SD),46019,1026,Leisure and hospitality,2026,1,37,298.0,290.0,293.0,293.7,1549790.0,False
+Butte (SD),46019,1026,Leisure and hospitality,2026,2,36,316.0,341.0,369.0,342.0,1888311.0,False
 Butte (SD),46019,72,Accommodation and food services,2015,1,27,251.0,258.0,255.0,254.7,791774.0,False
 Butte (SD),46019,72,Accommodation and food services,2015,2,29,261.0,297.0,304.0,287.3,930148.0,False
 Butte (SD),46019,72,Accommodation and food services,2015,3,29,317.0,371.0,314.0,334.0,1310411.0,False
@@ -584,6 +596,7 @@ Butte (SD),46019,72,Accommodation and food services,2025,2,34,305.0,315.0,332.0,
 Butte (SD),46019,72,Accommodation and food services,2025,3,31,343.0,346.0,320.0,336.3,1888243.0,False
 Butte (SD),46019,72,Accommodation and food services,2025,4,30,315.0,306.0,292.0,304.3,1758884.0,False
 Butte (SD),46019,72,Accommodation and food services,2026,1,29,280.0,272.0,275.0,275.7,1433233.0,False
+Butte (SD),46019,72,Accommodation and food services,2026,2,28,290.0,293.0,317.0,300.0,1675253.0,False
 Butte (SD),46019,721,Accommodation,2015,1,8,41.0,41.0,40.0,40.7,119769.0,False
 Butte (SD),46019,721,Accommodation,2015,2,9,44.0,63.0,69.0,58.7,186122.0,False
 Butte (SD),46019,721,Accommodation,2015,3,8,75.0,124.0,65.0,88.0,387253.0,False
@@ -629,6 +642,7 @@ Butte (SD),46019,721,Accommodation,2025,2,8,40.0,44.0,45.0,43.0,247055.0,False
 Butte (SD),46019,721,Accommodation,2025,3,7,51.0,50.0,47.0,49.3,301482.0,False
 Butte (SD),46019,721,Accommodation,2025,4,7,48.0,46.0,42.0,45.3,290786.0,False
 Butte (SD),46019,721,Accommodation,2026,1,7,40.0,38.0,40.0,39.3,225541.0,False
+Butte (SD),46019,721,Accommodation,2026,2,7,41.0,41.0,43.0,41.7,220846.0,False
 Butte (SD),46019,722,Food services and drinking places,2015,1,19,210.0,217.0,215.0,214.0,672005.0,False
 Butte (SD),46019,722,Food services and drinking places,2015,2,20,217.0,234.0,235.0,228.7,744026.0,False
 Butte (SD),46019,722,Food services and drinking places,2015,3,21,242.0,247.0,249.0,246.0,923158.0,False
@@ -674,6 +688,7 @@ Butte (SD),46019,722,Food services and drinking places,2025,2,26,265.0,271.0,287
 Butte (SD),46019,722,Food services and drinking places,2025,3,24,292.0,296.0,273.0,287.0,1586761.0,False
 Butte (SD),46019,722,Food services and drinking places,2025,4,23,267.0,260.0,250.0,259.0,1468098.0,False
 Butte (SD),46019,722,Food services and drinking places,2026,1,22,240.0,234.0,235.0,236.3,1207692.0,False
+Butte (SD),46019,722,Food services and drinking places,2026,2,21,249.0,252.0,274.0,258.3,1454407.0,False
 Custer (MT),30017,10,"Total, all industries",2015,1,453,4436.0,4378.0,4371.0,4395.0,38519123.0,False
 Custer (MT),30017,10,"Total, all industries",2015,2,451,4391.0,4515.0,4453.0,4453.0,38287009.0,False
 Custer (MT),30017,10,"Total, all industries",2015,3,460,4435.0,4404.0,4404.0,4414.3,38145669.0,False
@@ -719,6 +734,7 @@ Custer (MT),30017,10,"Total, all industries",2025,2,500,4255.0,4377.0,4236.0,428
 Custer (MT),30017,10,"Total, all industries",2025,3,499,4172.0,4166.0,4115.0,4151.0,51152234.0,False
 Custer (MT),30017,10,"Total, all industries",2025,4,511,4216.0,4194.0,4198.0,4202.7,55434770.0,False
 Custer (MT),30017,10,"Total, all industries",2026,1,517,4140.0,4057.0,4078.0,4091.7,51295236.0,False
+Custer (MT),30017,10,"Total, all industries",2026,2,517,4073.0,4222.0,4174.0,4156.3,50293136.0,False
 Custer (MT),30017,1026,Leisure and hospitality,2015,1,56,747.0,749.0,764.0,753.3,2829044.0,False
 Custer (MT),30017,1026,Leisure and hospitality,2015,2,58,775.0,894.0,842.0,837.0,3090580.0,False
 Custer (MT),30017,1026,Leisure and hospitality,2015,3,59,836.0,852.0,821.0,836.3,3470298.0,False
@@ -764,6 +780,7 @@ Custer (MT),30017,1026,Leisure and hospitality,2025,2,55,681.0,826.0,734.0,747.0
 Custer (MT),30017,1026,Leisure and hospitality,2025,3,55,725.0,731.0,708.0,721.3,4085995.0,False
 Custer (MT),30017,1026,Leisure and hospitality,2025,4,57,710.0,706.0,703.0,706.3,4059496.0,False
 Custer (MT),30017,1026,Leisure and hospitality,2026,1,59,707.0,691.0,714.0,704.0,3720088.0,False
+Custer (MT),30017,1026,Leisure and hospitality,2026,2,62,709.0,831.0,732.0,757.3,3954623.0,False
 Custer (MT),30017,72,Accommodation and food services,2015,1,38,630.0,635.0,647.0,637.3,2410569.0,False
 Custer (MT),30017,72,Accommodation and food services,2015,2,39,656.0,704.0,712.0,690.7,2587490.0,False
 Custer (MT),30017,72,Accommodation and food services,2015,3,40,712.0,723.0,698.0,711.0,2942575.0,False
@@ -809,6 +826,7 @@ Custer (MT),30017,72,Accommodation and food services,2025,2,36,553.0,596.0,598.0
 Custer (MT),30017,72,Accommodation and food services,2025,3,36,589.0,594.0,580.0,587.7,3475894.0,False
 Custer (MT),30017,72,Accommodation and food services,2025,4,37,580.0,573.0,572.0,575.0,3471434.0,False
 Custer (MT),30017,72,Accommodation and food services,2026,1,39,582.0,567.0,585.0,578.0,3179030.0,False
+Custer (MT),30017,72,Accommodation and food services,2026,2,41,577.0,572.0,597.0,582.0,3245797.0,False
 Custer (MT),30017,721,Accommodation,2015,1,9,128.0,133.0,133.0,131.3,547257.0,False
 Custer (MT),30017,721,Accommodation,2015,2,9,131.0,133.0,148.0,137.3,590150.0,False
 Custer (MT),30017,721,Accommodation,2015,3,10,153.0,153.0,150.0,152.0,703530.0,False
@@ -854,6 +872,7 @@ Custer (MT),30017,721,Accommodation,2025,2,9,110.0,122.0,132.0,121.3,766355.0,Fa
 Custer (MT),30017,721,Accommodation,2025,3,9,144.0,137.0,135.0,138.7,890834.0,False
 Custer (MT),30017,721,Accommodation,2025,4,9,124.0,113.0,108.0,115.0,849490.0,False
 Custer (MT),30017,721,Accommodation,2026,1,10,123.0,113.0,113.0,116.3,692929.0,False
+Custer (MT),30017,721,Accommodation,2026,2,10,117.0,124.0,128.0,123.0,758202.0,False
 Custer (MT),30017,722,Food services and drinking places,2015,1,29,502.0,502.0,514.0,506.0,1863312.0,False
 Custer (MT),30017,722,Food services and drinking places,2015,2,30,525.0,571.0,564.0,553.3,1997340.0,False
 Custer (MT),30017,722,Food services and drinking places,2015,3,30,559.0,570.0,548.0,559.0,2239045.0,False
@@ -899,6 +918,7 @@ Custer (MT),30017,722,Food services and drinking places,2025,2,27,443.0,474.0,46
 Custer (MT),30017,722,Food services and drinking places,2025,3,27,445.0,457.0,445.0,449.0,2585060.0,False
 Custer (MT),30017,722,Food services and drinking places,2025,4,28,456.0,460.0,464.0,460.0,2621944.0,False
 Custer (MT),30017,722,Food services and drinking places,2026,1,29,459.0,454.0,472.0,461.7,2486101.0,False
+Custer (MT),30017,722,Food services and drinking places,2026,2,31,460.0,448.0,469.0,459.0,2487595.0,False
 Dawson (MT),30021,10,"Total, all industries",2015,1,360,3003.0,3025.0,3008.0,3012.0,31964119.0,False
 Dawson (MT),30021,10,"Total, all industries",2015,2,359,3041.0,3051.0,3091.0,3061.0,31860719.0,False
 Dawson (MT),30021,10,"Total, all industries",2015,3,365,3002.0,3027.0,3018.0,3015.7,30026517.0,False
@@ -944,6 +964,7 @@ Dawson (MT),30021,10,"Total, all industries",2025,2,355,2626.0,2648.0,2678.0,265
 Dawson (MT),30021,10,"Total, all industries",2025,3,356,2659.0,2677.0,2619.0,2651.7,34505095.0,False
 Dawson (MT),30021,10,"Total, all industries",2025,4,360,2634.0,2587.0,2565.0,2595.3,36259988.0,False
 Dawson (MT),30021,10,"Total, all industries",2026,1,365,2549.0,2528.0,2516.0,2531.0,34522085.0,False
+Dawson (MT),30021,10,"Total, all industries",2026,2,365,2450.0,2506.0,2557.0,2504.3,35197213.0,False
 Dawson (MT),30021,1026,Leisure and hospitality,2015,1,45,550.0,557.0,559.0,555.3,2304521.0,False
 Dawson (MT),30021,1026,Leisure and hospitality,2015,2,44,554.0,567.0,591.0,570.7,2366352.0,False
 Dawson (MT),30021,1026,Leisure and hospitality,2015,3,44,574.0,579.0,585.0,579.3,2535487.0,False
@@ -989,6 +1010,7 @@ Dawson (MT),30021,1026,Leisure and hospitality,2025,2,40,450.0,454.0,483.0,462.3
 Dawson (MT),30021,1026,Leisure and hospitality,2025,3,41,473.0,481.0,473.0,475.7,2590284.0,False
 Dawson (MT),30021,1026,Leisure and hospitality,2025,4,41,454.0,438.0,428.0,440.0,2597590.0,False
 Dawson (MT),30021,1026,Leisure and hospitality,2026,1,42,440.0,435.0,443.0,439.3,2292846.0,False
+Dawson (MT),30021,1026,Leisure and hospitality,2026,2,43,387.0,399.0,425.0,403.7,2233424.0,False
 Dawson (MT),30021,72,Accommodation and food services,2015,1,39,504.0,511.0,514.0,509.7,1919409.0,False
 Dawson (MT),30021,72,Accommodation and food services,2015,2,37,502.0,510.0,526.0,512.7,1909457.0,False
 Dawson (MT),30021,72,Accommodation and food services,2015,3,37,514.0,519.0,521.0,518.0,2097542.0,False
@@ -1034,6 +1056,7 @@ Dawson (MT),30021,72,Accommodation and food services,2025,2,29,362.0,368.0,393.0
 Dawson (MT),30021,72,Accommodation and food services,2025,3,30,383.0,388.0,382.0,384.3,2005739.0,False
 Dawson (MT),30021,72,Accommodation and food services,2025,4,30,360.0,349.0,344.0,351.0,2051172.0,False
 Dawson (MT),30021,72,Accommodation and food services,2026,1,31,354.0,355.0,359.0,356.0,1729090.0,False
+Dawson (MT),30021,72,Accommodation and food services,2026,2,32,299.0,307.0,327.0,311.0,1689725.0,False
 Dawson (MT),30021,721,Accommodation,2015,1,13,193.0,199.0,195.0,195.7,848649.0,False
 Dawson (MT),30021,721,Accommodation,2015,2,13,194.0,187.0,196.0,192.3,803426.0,False
 Dawson (MT),30021,721,Accommodation,2015,3,13,202.0,205.0,203.0,203.3,921194.0,False
@@ -1079,6 +1102,7 @@ Dawson (MT),30021,721,Accommodation,2025,2,10,176.0,182.0,217.0,191.7,1131458.0,
 Dawson (MT),30021,721,Accommodation,2025,3,10,199.0,199.0,191.0,196.3,1208547.0,False
 Dawson (MT),30021,721,Accommodation,2025,4,11,176.0,172.0,166.0,171.3,1105478.0,False
 Dawson (MT),30021,721,Accommodation,2026,1,12,171.0,171.0,177.0,173.0,976383.0,False
+Dawson (MT),30021,721,Accommodation,2026,2,12,140.0,145.0,153.0,146.0,874826.0,False
 Dawson (MT),30021,722,Food services and drinking places,2015,1,26,311.0,312.0,319.0,314.0,1070760.0,False
 Dawson (MT),30021,722,Food services and drinking places,2015,2,24,308.0,323.0,330.0,320.3,1106031.0,False
 Dawson (MT),30021,722,Food services and drinking places,2015,3,24,312.0,314.0,318.0,314.7,1176348.0,False
@@ -1124,6 +1148,7 @@ Dawson (MT),30021,722,Food services and drinking places,2025,2,19,186.0,186.0,17
 Dawson (MT),30021,722,Food services and drinking places,2025,3,20,184.0,189.0,191.0,188.0,797192.0,False
 Dawson (MT),30021,722,Food services and drinking places,2025,4,19,184.0,177.0,178.0,179.7,945694.0,False
 Dawson (MT),30021,722,Food services and drinking places,2026,1,19,183.0,184.0,182.0,183.0,752707.0,False
+Dawson (MT),30021,722,Food services and drinking places,2026,2,20,159.0,162.0,174.0,165.0,814899.0,False
 Dunn,38025,10,"Total, all industries",2015,1,245,2860.0,2865.0,2790.0,2838.3,53768329.0,False
 Dunn,38025,10,"Total, all industries",2015,2,236,2656.0,2648.0,2587.0,2630.3,46718944.0,False
 Dunn,38025,10,"Total, all industries",2015,3,246,2529.0,2471.0,2358.0,2452.7,42090099.0,False
@@ -1169,6 +1194,7 @@ Dunn,38025,10,"Total, all industries",2025,2,199,1571.0,1599.0,1659.0,1609.7,349
 Dunn,38025,10,"Total, all industries",2025,3,199,1677.0,1687.0,1676.0,1680.0,36134144.0,False
 Dunn,38025,10,"Total, all industries",2025,4,201,1620.0,1621.0,1592.0,1611.0,38792019.0,False
 Dunn,38025,10,"Total, all industries",2026,1,195,1582.0,1583.0,1592.0,1585.7,45803389.0,False
+Dunn,38025,10,"Total, all industries",2026,2,192,1633.0,1569.0,1628.0,1610.0,36723883.0,False
 Dunn,38025,1026,Leisure and hospitality,2015,1,20,192.0,187.0,186.0,188.3,1288355.0,False
 Dunn,38025,1026,Leisure and hospitality,2015,2,20,173.0,175.0,182.0,176.7,1174130.0,False
 Dunn,38025,1026,Leisure and hospitality,2015,3,20,184.0,171.0,168.0,174.3,1118052.0,False
@@ -1214,6 +1240,7 @@ Dunn,38025,1026,Leisure and hospitality,2025,2,20,120.0,127.0,147.0,131.3,588918
 Dunn,38025,1026,Leisure and hospitality,2025,3,20,157.0,150.0,143.0,150.0,679942.0,False
 Dunn,38025,1026,Leisure and hospitality,2025,4,20,141.0,137.0,134.0,137.3,625663.0,False
 Dunn,38025,1026,Leisure and hospitality,2026,1,21,127.0,131.0,131.0,129.7,554134.0,False
+Dunn,38025,1026,Leisure and hospitality,2026,2,19,124.0,133.0,137.0,131.3,613350.0,False
 Dunn,38025,72,Accommodation and food services,2015,1,16,183.0,177.0,174.0,178.0,1257358.0,False
 Dunn,38025,72,Accommodation and food services,2015,2,15,161.0,155.0,152.0,156.0,1104631.0,False
 Dunn,38025,72,Accommodation and food services,2015,3,15,155.0,146.0,149.0,150.0,1037814.0,False
@@ -1259,6 +1286,7 @@ Dunn,38025,72,Accommodation and food services,2025,2,15,82.0,89.0,97.0,89.3,3666
 Dunn,38025,72,Accommodation and food services,2025,3,15,108.0,102.0,93.0,101.0,467559.0,False
 Dunn,38025,72,Accommodation and food services,2025,4,15,96.0,95.0,93.0,94.7,402410.0,False
 Dunn,38025,72,Accommodation and food services,2026,1,15,88.0,95.0,86.0,89.7,360604.0,False
+Dunn,38025,72,Accommodation and food services,2026,2,14,87.0,84.0,85.0,85.3,359436.0,False
 Dunn,38025,721,Accommodation,2015,1,7,99.0,91.0,92.0,94.0,902362.0,False
 Dunn,38025,721,Accommodation,2015,2,6,73.0,71.0,68.0,70.7,719777.0,False
 Dunn,38025,721,Accommodation,2015,3,6,74.0,67.0,66.0,69.0,690332.0,False
@@ -1304,6 +1332,7 @@ Dunn,38025,721,Accommodation,2025,2,4,21.0,25.0,26.0,24.0,149995.0,False
 Dunn,38025,721,Accommodation,2025,3,4,24.0,23.0,26.0,24.3,153294.0,False
 Dunn,38025,721,Accommodation,2025,4,4,23.0,24.0,23.0,23.3,153883.0,False
 Dunn,38025,721,Accommodation,2026,1,4,22.0,23.0,15.0,20.0,126245.0,False
+Dunn,38025,721,Accommodation,2026,2,4,18.0,18.0,19.0,18.3,114886.0,False
 Dunn,38025,722,Food services and drinking places,2015,1,9,84.0,86.0,82.0,84.0,354996.0,False
 Dunn,38025,722,Food services and drinking places,2015,2,9,88.0,84.0,84.0,85.3,384854.0,False
 Dunn,38025,722,Food services and drinking places,2015,3,9,81.0,79.0,83.0,81.0,347482.0,False
@@ -1349,6 +1378,7 @@ Dunn,38025,722,Food services and drinking places,2025,2,11,61.0,64.0,71.0,65.3,2
 Dunn,38025,722,Food services and drinking places,2025,3,11,84.0,79.0,67.0,76.7,314265.0,False
 Dunn,38025,722,Food services and drinking places,2025,4,11,73.0,71.0,70.0,71.3,248527.0,False
 Dunn,38025,722,Food services and drinking places,2026,1,11,66.0,72.0,71.0,69.7,234359.0,False
+Dunn,38025,722,Food services and drinking places,2026,2,10,69.0,66.0,66.0,67.0,244550.0,False
 Fallon (MT),30025,10,"Total, all industries",2015,1,171,1330.0,1330.0,1329.0,1329.7,23327614.0,False
 Fallon (MT),30025,10,"Total, all industries",2015,2,168,1264.0,1285.0,1254.0,1267.7,15246331.0,False
 Fallon (MT),30025,10,"Total, all industries",2015,3,175,1258.0,1230.0,1190.0,1226.0,15917420.0,False
@@ -1394,6 +1424,7 @@ Fallon (MT),30025,10,"Total, all industries",2025,2,160,894.0,900.0,917.0,903.7,
 Fallon (MT),30025,10,"Total, all industries",2025,3,162,891.0,904.0,885.0,893.3,11984762.0,False
 Fallon (MT),30025,10,"Total, all industries",2025,4,164,881.0,891.0,887.0,886.3,14855626.0,False
 Fallon (MT),30025,10,"Total, all industries",2026,1,169,914.0,962.0,952.0,942.7,14354038.0,False
+Fallon (MT),30025,10,"Total, all industries",2026,2,170,861.0,851.0,864.0,858.7,11158318.0,False
 Fallon (MT),30025,1026,Leisure and hospitality,2015,1,16,93.0,92.0,96.0,93.7,337974.0,False
 Fallon (MT),30025,1026,Leisure and hospitality,2015,2,15,99.0,95.0,87.0,93.7,320884.0,False
 Fallon (MT),30025,1026,Leisure and hospitality,2015,3,15,84.0,89.0,84.0,85.7,341845.0,False
@@ -1439,6 +1470,7 @@ Fallon (MT),30025,1026,Leisure and hospitality,2025,2,14,82.0,89.0,94.0,88.3,360
 Fallon (MT),30025,1026,Leisure and hospitality,2025,3,15,81.0,89.0,87.0,85.7,412485.0,False
 Fallon (MT),30025,1026,Leisure and hospitality,2025,4,15,85.0,85.0,81.0,83.7,420846.0,False
 Fallon (MT),30025,1026,Leisure and hospitality,2026,1,16,74.0,73.0,83.0,76.7,369155.0,False
+Fallon (MT),30025,1026,Leisure and hospitality,2026,2,16,76.0,83.0,84.0,81.0,393415.0,False
 Fallon (MT),30025,72,Accommodation and food services,2015,1,14,,,,,,True
 Fallon (MT),30025,72,Accommodation and food services,2015,2,14,,,,,,True
 Fallon (MT),30025,72,Accommodation and food services,2015,3,14,,,,,,True
@@ -1484,6 +1516,7 @@ Fallon (MT),30025,72,Accommodation and food services,2025,2,13,,,,,,True
 Fallon (MT),30025,72,Accommodation and food services,2025,3,14,,,,,,True
 Fallon (MT),30025,72,Accommodation and food services,2025,4,14,,,,,,True
 Fallon (MT),30025,72,Accommodation and food services,2026,1,15,,,,,,True
+Fallon (MT),30025,72,Accommodation and food services,2026,2,15,,,,,,True
 Fallon (MT),30025,721,Accommodation,2015,1,4,,,,,,True
 Fallon (MT),30025,721,Accommodation,2015,2,4,,,,,,True
 Fallon (MT),30025,721,Accommodation,2015,3,4,,,,,,True
@@ -1529,6 +1562,7 @@ Fallon (MT),30025,721,Accommodation,2025,2,4,,,,,,True
 Fallon (MT),30025,721,Accommodation,2025,3,4,,,,,,True
 Fallon (MT),30025,721,Accommodation,2025,4,4,,,,,,True
 Fallon (MT),30025,721,Accommodation,2026,1,5,,,,,,True
+Fallon (MT),30025,721,Accommodation,2026,2,5,,,,,,True
 Fallon (MT),30025,722,Food services and drinking places,2015,1,10,60.0,57.0,62.0,59.7,190199.0,False
 Fallon (MT),30025,722,Food services and drinking places,2015,2,10,63.0,56.0,48.0,55.7,201319.0,False
 Fallon (MT),30025,722,Food services and drinking places,2015,3,10,49.0,52.0,49.0,50.0,200184.0,False
@@ -1574,6 +1608,7 @@ Fallon (MT),30025,722,Food services and drinking places,2025,2,9,57.0,57.0,57.0,
 Fallon (MT),30025,722,Food services and drinking places,2025,3,10,43.0,56.0,56.0,51.7,226200.0,False
 Fallon (MT),30025,722,Food services and drinking places,2025,4,10,55.0,58.0,52.0,55.0,266776.0,False
 Fallon (MT),30025,722,Food services and drinking places,2026,1,10,47.0,46.0,53.0,48.7,205557.0,False
+Fallon (MT),30025,722,Food services and drinking places,2026,2,10,49.0,50.0,49.0,49.3,238846.0,False
 Golden Valley,38033,10,"Total, all industries",2015,1,76,527.0,519.0,523.0,523.0,5091277.0,False
 Golden Valley,38033,10,"Total, all industries",2015,2,78,523.0,513.0,528.0,521.3,5224162.0,False
 Golden Valley,38033,10,"Total, all industries",2015,3,80,545.0,552.0,508.0,535.0,5046698.0,False
@@ -1619,6 +1654,7 @@ Golden Valley,38033,10,"Total, all industries",2025,2,74,468.0,465.0,484.0,472.3
 Golden Valley,38033,10,"Total, all industries",2025,3,75,478.0,501.0,486.0,488.3,6409550.0,False
 Golden Valley,38033,10,"Total, all industries",2025,4,77,481.0,476.0,483.0,480.0,7530146.0,False
 Golden Valley,38033,10,"Total, all industries",2026,1,74,465.0,466.0,466.0,465.7,5997284.0,False
+Golden Valley,38033,10,"Total, all industries",2026,2,77,460.0,468.0,478.0,468.7,6429021.0,False
 Golden Valley,38033,1026,Leisure and hospitality,2015,1,5,24.0,24.0,27.0,25.0,64685.0,False
 Golden Valley,38033,1026,Leisure and hospitality,2015,2,6,22.0,23.0,26.0,23.7,88828.0,False
 Golden Valley,38033,1026,Leisure and hospitality,2015,3,6,39.0,41.0,31.0,37.0,117746.0,False
@@ -1664,6 +1700,7 @@ Golden Valley,38033,1026,Leisure and hospitality,2025,2,6,22.0,24.0,28.0,24.7,86
 Golden Valley,38033,1026,Leisure and hospitality,2025,3,6,29.0,36.0,36.0,33.7,124432.0,False
 Golden Valley,38033,1026,Leisure and hospitality,2025,4,6,32.0,29.0,25.0,28.7,100491.0,False
 Golden Valley,38033,1026,Leisure and hospitality,2026,1,6,22.0,20.0,20.0,20.7,64163.0,False
+Golden Valley,38033,1026,Leisure and hospitality,2026,2,6,13.0,16.0,17.0,15.3,51815.0,False
 Golden Valley,38033,72,Accommodation and food services,2015,1,4,,,,,,True
 Golden Valley,38033,72,Accommodation and food services,2015,2,5,,,,,,True
 Golden Valley,38033,72,Accommodation and food services,2015,3,5,,,,,,True
@@ -1709,6 +1746,7 @@ Golden Valley,38033,72,Accommodation and food services,2025,2,6,22.0,24.0,28.0,2
 Golden Valley,38033,72,Accommodation and food services,2025,3,6,29.0,36.0,36.0,33.7,124432.0,False
 Golden Valley,38033,72,Accommodation and food services,2025,4,6,32.0,29.0,25.0,28.7,100491.0,False
 Golden Valley,38033,72,Accommodation and food services,2026,1,6,22.0,20.0,20.0,20.7,64163.0,False
+Golden Valley,38033,72,Accommodation and food services,2026,2,6,13.0,16.0,17.0,15.3,51815.0,False
 Golden Valley,38033,721,Accommodation,2015,1,2,,,,,,True
 Golden Valley,38033,721,Accommodation,2015,2,3,14.0,14.0,13.0,13.7,47966.0,False
 Golden Valley,38033,721,Accommodation,2015,3,3,22.0,24.0,15.0,20.3,75944.0,False
@@ -1754,6 +1792,7 @@ Golden Valley,38033,721,Accommodation,2025,2,2,,,,,,True
 Golden Valley,38033,721,Accommodation,2025,3,2,,,,,,True
 Golden Valley,38033,721,Accommodation,2025,4,2,,,,,,True
 Golden Valley,38033,721,Accommodation,2026,1,2,,,,,,True
+Golden Valley,38033,721,Accommodation,2026,2,2,,,,,,True
 Golden Valley,38033,722,Food services and drinking places,2015,1,2,,,,,,True
 Golden Valley,38033,722,Food services and drinking places,2015,2,2,,,,,,True
 Golden Valley,38033,722,Food services and drinking places,2015,3,2,,,,,,True
@@ -1799,6 +1838,7 @@ Golden Valley,38033,722,Food services and drinking places,2025,2,4,,,,,,True
 Golden Valley,38033,722,Food services and drinking places,2025,3,4,,,,,,True
 Golden Valley,38033,722,Food services and drinking places,2025,4,4,,,,,,True
 Golden Valley,38033,722,Food services and drinking places,2026,1,4,,,,,,True
+Golden Valley,38033,722,Food services and drinking places,2026,2,4,,,,,,True
 Harding (SD),46063,10,"Total, all industries",2015,1,46,331.0,316.0,312.0,319.7,3786866.0,False
 Harding (SD),46063,10,"Total, all industries",2015,2,46,305.0,319.0,327.0,317.0,3472200.0,False
 Harding (SD),46063,10,"Total, all industries",2015,3,45,331.0,331.0,330.0,330.7,4296633.0,False
@@ -1844,6 +1884,7 @@ Harding (SD),46063,10,"Total, all industries",2025,2,55,347.0,354.0,361.0,354.0,
 Harding (SD),46063,10,"Total, all industries",2025,3,55,357.0,353.0,347.0,352.3,4351603.0,False
 Harding (SD),46063,10,"Total, all industries",2025,4,54,345.0,340.0,338.0,341.0,4842868.0,False
 Harding (SD),46063,10,"Total, all industries",2026,1,55,313.0,304.0,305.0,307.3,4043336.0,False
+Harding (SD),46063,10,"Total, all industries",2026,2,59,322.0,353.0,336.0,337.0,4450853.0,False
 Harding (SD),46063,1026,Leisure and hospitality,2015,1,5,20.0,20.0,18.0,19.3,58655.0,False
 Harding (SD),46063,1026,Leisure and hospitality,2015,2,5,21.0,21.0,23.0,21.7,63336.0,False
 Harding (SD),46063,1026,Leisure and hospitality,2015,3,5,25.0,24.0,22.0,23.7,68811.0,False
@@ -1889,6 +1930,7 @@ Harding (SD),46063,1026,Leisure and hospitality,2025,2,4,22.0,24.0,25.0,23.7,906
 Harding (SD),46063,1026,Leisure and hospitality,2025,3,5,27.0,29.0,30.0,28.7,130271.0,False
 Harding (SD),46063,1026,Leisure and hospitality,2025,4,4,22.0,21.0,20.0,21.0,102290.0,False
 Harding (SD),46063,1026,Leisure and hospitality,2026,1,4,22.0,20.0,21.0,21.0,88490.0,False
+Harding (SD),46063,1026,Leisure and hospitality,2026,2,4,21.0,22.0,23.0,22.0,134018.0,False
 Harding (SD),46063,72,Accommodation and food services,2015,1,4,,,,,,True
 Harding (SD),46063,72,Accommodation and food services,2015,2,4,,,,,,True
 Harding (SD),46063,72,Accommodation and food services,2015,3,4,,,,,,True
@@ -1934,6 +1976,7 @@ Harding (SD),46063,72,Accommodation and food services,2025,2,3,,,,,,True
 Harding (SD),46063,72,Accommodation and food services,2025,3,3,,,,,,True
 Harding (SD),46063,72,Accommodation and food services,2025,4,2,,,,,,True
 Harding (SD),46063,72,Accommodation and food services,2026,1,2,,,,,,True
+Harding (SD),46063,72,Accommodation and food services,2026,2,2,,,,,,True
 Harding (SD),46063,721,Accommodation,2015,1,1,,,,,,True
 Harding (SD),46063,721,Accommodation,2015,2,1,,,,,,True
 Harding (SD),46063,721,Accommodation,2015,3,1,,,,,,True
@@ -1979,6 +2022,7 @@ Harding (SD),46063,721,Accommodation,2025,2,1,,,,,,True
 Harding (SD),46063,721,Accommodation,2025,3,1,,,,,,True
 Harding (SD),46063,721,Accommodation,2025,4,1,,,,,,True
 Harding (SD),46063,721,Accommodation,2026,1,1,,,,,,True
+Harding (SD),46063,721,Accommodation,2026,2,1,,,,,,True
 Harding (SD),46063,722,Food services and drinking places,2015,1,3,17.0,17.0,17.0,17.0,44255.0,False
 Harding (SD),46063,722,Food services and drinking places,2015,2,3,20.0,20.0,22.0,20.7,53336.0,False
 Harding (SD),46063,722,Food services and drinking places,2015,3,3,22.0,23.0,21.0,22.0,56611.0,False
@@ -2024,6 +2068,7 @@ Harding (SD),46063,722,Food services and drinking places,2025,2,2,,,,,,True
 Harding (SD),46063,722,Food services and drinking places,2025,3,2,,,,,,True
 Harding (SD),46063,722,Food services and drinking places,2025,4,1,,,,,,True
 Harding (SD),46063,722,Food services and drinking places,2026,1,1,,,,,,True
+Harding (SD),46063,722,Food services and drinking places,2026,2,1,,,,,,True
 Lawrence (SD),46081,10,"Total, all industries",2015,1,1100,9473.0,9552.0,9676.0,9567.0,77752671.0,False
 Lawrence (SD),46081,10,"Total, all industries",2015,2,1120,9516.0,9796.0,10257.0,9856.3,78459244.0,False
 Lawrence (SD),46081,10,"Total, all industries",2015,3,1124,10352.0,10346.0,10068.0,10255.3,80961949.0,False
@@ -2069,6 +2114,7 @@ Lawrence (SD),46081,10,"Total, all industries",2025,2,1628,11925.0,12132.0,12280
 Lawrence (SD),46081,10,"Total, all industries",2025,3,1650,12528.0,12410.0,12055.0,12331.0,156031812.0,False
 Lawrence (SD),46081,10,"Total, all industries",2025,4,1660,12051.0,11816.0,11975.0,11947.3,156229997.0,False
 Lawrence (SD),46081,10,"Total, all industries",2026,1,1661,11798.0,11808.0,11874.0,11826.7,158026297.0,False
+Lawrence (SD),46081,10,"Total, all industries",2026,2,1671,11830.0,12112.0,12368.0,12103.3,154272392.0,False
 Lawrence (SD),46081,1026,Leisure and hospitality,2015,1,175,3348.0,3425.0,3452.0,3408.3,16609646.0,False
 Lawrence (SD),46081,1026,Leisure and hospitality,2015,2,178,3286.0,3437.0,3779.0,3500.7,17803125.0,False
 Lawrence (SD),46081,1026,Leisure and hospitality,2015,3,177,3893.0,3960.0,3660.0,3837.7,21387828.0,False
@@ -2114,6 +2160,7 @@ Lawrence (SD),46081,1026,Leisure and hospitality,2025,2,196,3754.0,3889.0,4096.0
 Lawrence (SD),46081,1026,Leisure and hospitality,2025,3,199,4264.0,4185.0,3959.0,4136.0,34200090.0,False
 Lawrence (SD),46081,1026,Leisure and hospitality,2025,4,202,3822.0,3619.0,3686.0,3709.0,29564896.0,False
 Lawrence (SD),46081,1026,Leisure and hospitality,2026,1,201,3617.0,3585.0,3609.0,3603.7,27665728.0,False
+Lawrence (SD),46081,1026,Leisure and hospitality,2026,2,200,3547.0,3776.0,4091.0,3804.7,29713348.0,False
 Lawrence (SD),46081,72,Accommodation and food services,2015,1,130,2441.0,2505.0,2531.0,2492.3,11921522.0,False
 Lawrence (SD),46081,72,Accommodation and food services,2015,2,135,2580.0,2669.0,2920.0,2723.0,13128600.0,False
 Lawrence (SD),46081,72,Accommodation and food services,2015,3,133,2986.0,3055.0,2842.0,2961.0,15835043.0,False
@@ -2159,6 +2206,7 @@ Lawrence (SD),46081,72,Accommodation and food services,2025,2,154,3151.0,3319.0,
 Lawrence (SD),46081,72,Accommodation and food services,2025,3,156,3595.0,3554.0,3412.0,3520.3,28625168.0,False
 Lawrence (SD),46081,72,Accommodation and food services,2025,4,159,3246.0,3096.0,3036.0,3126.0,24557526.0,False
 Lawrence (SD),46081,72,Accommodation and food services,2026,1,159,2966.0,2940.0,2949.0,2951.7,22500119.0,False
+Lawrence (SD),46081,72,Accommodation and food services,2026,2,158,2965.0,3176.0,3422.0,3187.7,24766040.0,False
 Lawrence (SD),46081,721,Accommodation,2015,1,66,1504.0,1546.0,1569.0,1539.7,8780749.0,False
 Lawrence (SD),46081,721,Accommodation,2015,2,69,1591.0,1667.0,1827.0,1695.0,9507844.0,False
 Lawrence (SD),46081,721,Accommodation,2015,3,65,1864.0,1850.0,1706.0,1806.7,11161218.0,False
@@ -2204,6 +2252,7 @@ Lawrence (SD),46081,721,Accommodation,2025,2,57,1723.0,1812.0,1932.0,1822.3,1577
 Lawrence (SD),46081,721,Accommodation,2025,3,58,2004.0,1935.0,1887.0,1942.0,18142339.0,False
 Lawrence (SD),46081,721,Accommodation,2025,4,60,1797.0,1710.0,1679.0,1728.7,16122555.0,False
 Lawrence (SD),46081,721,Accommodation,2026,1,59,1652.0,1641.0,1644.0,1645.7,15111568.0,False
+Lawrence (SD),46081,721,Accommodation,2026,2,59,1680.0,1782.0,1901.0,1787.7,16151234.0,False
 Lawrence (SD),46081,722,Food services and drinking places,2015,1,64,937.0,959.0,962.0,952.7,3140773.0,False
 Lawrence (SD),46081,722,Food services and drinking places,2015,2,66,989.0,1002.0,1093.0,1028.0,3620756.0,False
 Lawrence (SD),46081,722,Food services and drinking places,2015,3,68,1122.0,1205.0,1136.0,1154.3,4673825.0,False
@@ -2249,6 +2298,7 @@ Lawrence (SD),46081,722,Food services and drinking places,2025,2,97,1428.0,1507.
 Lawrence (SD),46081,722,Food services and drinking places,2025,3,98,1591.0,1619.0,1525.0,1578.3,10482829.0,False
 Lawrence (SD),46081,722,Food services and drinking places,2025,4,99,1449.0,1386.0,1357.0,1397.3,8434971.0,False
 Lawrence (SD),46081,722,Food services and drinking places,2026,1,100,1314.0,1299.0,1305.0,1306.0,7388551.0,False
+Lawrence (SD),46081,722,Food services and drinking places,2026,2,99,1285.0,1394.0,1521.0,1400.0,8614806.0,False
 McKenzie,38053,10,"Total, all industries",2015,1,799,11160.0,10311.0,9936.0,10469.0,209400486.0,False
 McKenzie,38053,10,"Total, all industries",2015,2,811,9710.0,9377.0,9203.0,9430.0,186348877.0,False
 McKenzie,38053,10,"Total, all industries",2015,3,815,8941.0,8971.0,8765.0,8892.3,175851061.0,False
@@ -2294,6 +2344,7 @@ McKenzie,38053,10,"Total, all industries",2025,2,796,8722.0,8748.0,8848.0,8772.7
 McKenzie,38053,10,"Total, all industries",2025,3,805,8822.0,9040.0,9013.0,8958.3,218924008.0,False
 McKenzie,38053,10,"Total, all industries",2025,4,807,9147.0,9066.0,8744.0,8985.7,237593447.0,False
 McKenzie,38053,10,"Total, all industries",2026,1,804,8538.0,8404.0,8238.0,8393.3,224500300.0,False
+McKenzie,38053,10,"Total, all industries",2026,2,807,8188.0,8219.0,8262.0,8223.0,207001269.0,False
 McKenzie,38053,1026,Leisure and hospitality,2015,1,54,679.0,657.0,639.0,658.3,4716963.0,False
 McKenzie,38053,1026,Leisure and hospitality,2015,2,56,646.0,639.0,637.0,640.7,4499375.0,False
 McKenzie,38053,1026,Leisure and hospitality,2015,3,56,632.0,604.0,585.0,607.0,4317172.0,False
@@ -2339,6 +2390,7 @@ McKenzie,38053,1026,Leisure and hospitality,2025,2,44,475.0,485.0,529.0,496.3,36
 McKenzie,38053,1026,Leisure and hospitality,2025,3,45,491.0,515.0,503.0,503.0,3613781.0,False
 McKenzie,38053,1026,Leisure and hospitality,2025,4,46,498.0,540.0,528.0,522.0,3913685.0,False
 McKenzie,38053,1026,Leisure and hospitality,2026,1,46,541.0,516.0,495.0,517.3,3429849.0,False
+McKenzie,38053,1026,Leisure and hospitality,2026,2,46,508.0,543.0,548.0,533.0,3893392.0,False
 McKenzie,38053,72,Accommodation and food services,2015,1,50,620.0,598.0,574.0,597.3,4284594.0,False
 McKenzie,38053,72,Accommodation and food services,2015,2,51,576.0,566.0,560.0,567.3,3929012.0,False
 McKenzie,38053,72,Accommodation and food services,2015,3,50,557.0,539.0,530.0,542.0,3753806.0,False
@@ -2384,6 +2436,7 @@ McKenzie,38053,72,Accommodation and food services,2025,2,39,442.0,442.0,482.0,45
 McKenzie,38053,72,Accommodation and food services,2025,3,40,446.0,476.0,462.0,461.3,3371355.0,False
 McKenzie,38053,72,Accommodation and food services,2025,4,41,462.0,505.0,492.0,486.3,3672613.0,False
 McKenzie,38053,72,Accommodation and food services,2026,1,41,501.0,483.0,466.0,483.3,3252540.0,False
+McKenzie,38053,72,Accommodation and food services,2026,2,41,472.0,507.0,517.0,498.7,3688665.0,False
 McKenzie,38053,721,Accommodation,2015,1,30,279.0,259.0,234.0,257.3,2474165.0,False
 McKenzie,38053,721,Accommodation,2015,2,31,227.0,223.0,235.0,228.3,1974888.0,False
 McKenzie,38053,721,Accommodation,2015,3,29,227.0,234.0,216.0,225.7,1921500.0,False
@@ -2429,6 +2482,7 @@ McKenzie,38053,721,Accommodation,2025,2,16,133.0,134.0,151.0,139.3,1240007.0,Fal
 McKenzie,38053,721,Accommodation,2025,3,16,151.0,149.0,135.0,145.0,1284496.0,False
 McKenzie,38053,721,Accommodation,2025,4,16,136.0,121.0,119.0,125.3,1266353.0,False
 McKenzie,38053,721,Accommodation,2026,1,16,124.0,125.0,123.0,124.0,1087718.0,False
+McKenzie,38053,721,Accommodation,2026,2,16,109.0,125.0,124.0,119.3,1111181.0,False
 McKenzie,38053,722,Food services and drinking places,2015,1,20,341.0,339.0,340.0,340.0,1810429.0,False
 McKenzie,38053,722,Food services and drinking places,2015,2,20,349.0,343.0,325.0,339.0,1954124.0,False
 McKenzie,38053,722,Food services and drinking places,2015,3,21,330.0,305.0,314.0,316.3,1832306.0,False
@@ -2474,6 +2528,7 @@ McKenzie,38053,722,Food services and drinking places,2025,2,23,309.0,308.0,331.0
 McKenzie,38053,722,Food services and drinking places,2025,3,24,295.0,327.0,327.0,316.3,2086859.0,False
 McKenzie,38053,722,Food services and drinking places,2025,4,25,326.0,384.0,373.0,361.0,2406260.0,False
 McKenzie,38053,722,Food services and drinking places,2026,1,25,377.0,358.0,343.0,359.3,2164822.0,False
+McKenzie,38053,722,Food services and drinking places,2026,2,25,363.0,382.0,393.0,379.3,2577484.0,False
 Slope,38087,10,"Total, all industries",2015,1,22,,,,,,True
 Slope,38087,10,"Total, all industries",2015,2,23,,,,,,True
 Slope,38087,10,"Total, all industries",2015,3,22,,,,,,True
@@ -2519,6 +2574,7 @@ Slope,38087,10,"Total, all industries",2025,2,10,55.0,57.0,58.0,56.7,1380845.0,F
 Slope,38087,10,"Total, all industries",2025,3,10,67.0,67.0,69.0,67.7,1462290.0,False
 Slope,38087,10,"Total, all industries",2025,4,10,59.0,53.0,46.0,52.7,1189002.0,False
 Slope,38087,10,"Total, all industries",2026,1,9,50.0,49.0,47.0,48.7,893637.0,False
+Slope,38087,10,"Total, all industries",2026,2,10,54.0,55.0,57.0,55.3,1145375.0,False
 Slope,38087,1026,Leisure and hospitality,2015,1,2,,,,,,True
 Slope,38087,1026,Leisure and hospitality,2015,2,2,,,,,,True
 Slope,38087,1026,Leisure and hospitality,2015,3,2,,,,,,True
@@ -2564,6 +2620,7 @@ Slope,38087,1026,Leisure and hospitality,2025,2,2,,,,,,True
 Slope,38087,1026,Leisure and hospitality,2025,3,2,,,,,,True
 Slope,38087,1026,Leisure and hospitality,2025,4,2,,,,,,True
 Slope,38087,1026,Leisure and hospitality,2026,1,2,,,,,,True
+Slope,38087,1026,Leisure and hospitality,2026,2,2,,,,,,True
 Slope,38087,72,Accommodation and food services,2015,1,2,,,,,,True
 Slope,38087,72,Accommodation and food services,2015,2,2,,,,,,True
 Slope,38087,72,Accommodation and food services,2015,3,2,,,,,,True
@@ -2609,6 +2666,7 @@ Slope,38087,72,Accommodation and food services,2025,2,2,,,,,,True
 Slope,38087,72,Accommodation and food services,2025,3,2,,,,,,True
 Slope,38087,72,Accommodation and food services,2025,4,2,,,,,,True
 Slope,38087,72,Accommodation and food services,2026,1,2,,,,,,True
+Slope,38087,72,Accommodation and food services,2026,2,2,,,,,,True
 Slope,38087,722,Food services and drinking places,2015,1,2,,,,,,True
 Slope,38087,722,Food services and drinking places,2015,2,2,,,,,,True
 Slope,38087,722,Food services and drinking places,2015,3,2,,,,,,True
@@ -2654,6 +2712,7 @@ Slope,38087,722,Food services and drinking places,2025,2,2,,,,,,True
 Slope,38087,722,Food services and drinking places,2025,3,2,,,,,,True
 Slope,38087,722,Food services and drinking places,2025,4,2,,,,,,True
 Slope,38087,722,Food services and drinking places,2026,1,2,,,,,,True
+Slope,38087,722,Food services and drinking places,2026,2,2,,,,,,True
 Stark,38089,10,"Total, all industries",2015,1,1490,22242.0,21528.0,20953.0,21574.3,367652930.0,False
 Stark,38089,10,"Total, all industries",2015,2,1496,20242.0,20189.0,20245.0,20225.3,320367464.0,False
 Stark,38089,10,"Total, all industries",2015,3,1503,20095.0,19873.0,19330.0,19766.0,297487801.0,False
@@ -2699,6 +2758,7 @@ Stark,38089,10,"Total, all industries",2025,2,1504,16742.0,17136.0,17323.0,17067
 Stark,38089,10,"Total, all industries",2025,3,1531,17472.0,17550.0,17334.0,17452.0,328900973.0,False
 Stark,38089,10,"Total, all industries",2025,4,1537,17475.0,17339.0,16867.0,17227.0,344581610.0,False
 Stark,38089,10,"Total, all industries",2026,1,1523,15983.0,16003.0,16068.0,16018.0,289815688.0,False
+Stark,38089,10,"Total, all industries",2026,2,1544,16261.0,16704.0,16930.0,16631.7,312919463.0,False
 Stark,38089,1026,Leisure and hospitality,2015,1,110,2033.0,1970.0,1971.0,1991.3,9903755.0,False
 Stark,38089,1026,Leisure and hospitality,2015,2,114,1928.0,2008.0,2022.0,1986.0,10063304.0,False
 Stark,38089,1026,Leisure and hospitality,2015,3,117,1989.0,1988.0,1955.0,1977.3,10006144.0,False
@@ -2744,6 +2804,7 @@ Stark,38089,1026,Leisure and hospitality,2025,2,117,1722.0,1802.0,1873.0,1799.0,
 Stark,38089,1026,Leisure and hospitality,2025,3,117,1945.0,1973.0,1825.0,1914.3,11415059.0,False
 Stark,38089,1026,Leisure and hospitality,2025,4,117,1854.0,1853.0,1818.0,1841.7,11325204.0,False
 Stark,38089,1026,Leisure and hospitality,2026,1,118,1777.0,1840.0,1814.0,1810.3,10286760.0,False
+Stark,38089,1026,Leisure and hospitality,2026,2,118,1703.0,1811.0,1886.0,1800.0,10874556.0,False
 Stark,38089,72,Accommodation and food services,2015,1,99,1828.0,1766.0,1766.0,1786.7,9209762.0,False
 Stark,38089,72,Accommodation and food services,2015,2,102,1771.0,1849.0,1867.0,1829.0,9472715.0,False
 Stark,38089,72,Accommodation and food services,2015,3,105,1823.0,1831.0,1798.0,1817.3,9462725.0,False
@@ -2789,6 +2850,7 @@ Stark,38089,72,Accommodation and food services,2025,2,103,1547.0,1623.0,1637.0,1
 Stark,38089,72,Accommodation and food services,2025,3,102,1695.0,1732.0,1652.0,1693.0,10441249.0,False
 Stark,38089,72,Accommodation and food services,2025,4,101,1616.0,1622.0,1588.0,1608.7,10326890.0,False
 Stark,38089,72,Accommodation and food services,2026,1,102,1550.0,1608.0,1592.0,1583.3,9182057.0,False
+Stark,38089,72,Accommodation and food services,2026,2,102,1542.0,1616.0,1638.0,1598.7,9808353.0,False
 Stark,38089,721,Accommodation,2015,1,29,414.0,398.0,412.0,408.0,2673849.0,False
 Stark,38089,721,Accommodation,2015,2,29,386.0,387.0,380.0,384.3,2475829.0,False
 Stark,38089,721,Accommodation,2015,3,30,385.0,397.0,392.0,391.3,2425408.0,False
@@ -2834,6 +2896,7 @@ Stark,38089,721,Accommodation,2025,2,22,214.0,242.0,252.0,236.0,1540363.0,False
 Stark,38089,721,Accommodation,2025,3,22,276.0,283.0,258.0,272.3,1802050.0,False
 Stark,38089,721,Accommodation,2025,4,22,244.0,236.0,218.0,232.7,1570062.0,False
 Stark,38089,721,Accommodation,2026,1,22,207.0,211.0,211.0,209.7,1348400.0,False
+Stark,38089,721,Accommodation,2026,2,22,221.0,253.0,266.0,246.7,1577206.0,False
 Stark,38089,722,Food services and drinking places,2015,1,70,1414.0,1368.0,1354.0,1378.7,6535913.0,False
 Stark,38089,722,Food services and drinking places,2015,2,73,1385.0,1462.0,1487.0,1444.7,6996886.0,False
 Stark,38089,722,Food services and drinking places,2015,3,75,1438.0,1434.0,1406.0,1426.0,7037317.0,False
@@ -2879,6 +2942,7 @@ Stark,38089,722,Food services and drinking places,2025,2,81,1333.0,1381.0,1385.0
 Stark,38089,722,Food services and drinking places,2025,3,80,1419.0,1449.0,1394.0,1420.7,8639199.0,False
 Stark,38089,722,Food services and drinking places,2025,4,79,1372.0,1386.0,1370.0,1376.0,8756828.0,False
 Stark,38089,722,Food services and drinking places,2026,1,80,1343.0,1397.0,1381.0,1373.7,7833657.0,False
+Stark,38089,722,Food services and drinking places,2026,2,80,1321.0,1363.0,1372.0,1352.0,8231147.0,False
 Wibaux (MT),30109,10,"Total, all industries",2015,1,38,157.0,162.0,159.0,159.3,1328370.0,False
 Wibaux (MT),30109,10,"Total, all industries",2015,2,38,174.0,167.0,164.0,168.3,1285363.0,False
 Wibaux (MT),30109,10,"Total, all industries",2015,3,39,166.0,169.0,156.0,163.7,1273819.0,False
@@ -2924,6 +2988,7 @@ Wibaux (MT),30109,10,"Total, all industries",2025,2,36,117.0,118.0,121.0,118.7,1
 Wibaux (MT),30109,10,"Total, all industries",2025,3,34,131.0,126.0,123.0,126.7,1060146.0,False
 Wibaux (MT),30109,10,"Total, all industries",2025,4,34,123.0,120.0,114.0,119.0,1239803.0,False
 Wibaux (MT),30109,10,"Total, all industries",2026,1,35,115.0,116.0,114.0,115.0,1120398.0,False
+Wibaux (MT),30109,10,"Total, all industries",2026,2,33,118.0,117.0,116.0,117.0,1066411.0,False
 Wibaux (MT),30109,1026,Leisure and hospitality,2015,1,6,39.0,42.0,40.0,40.3,174316.0,False
 Wibaux (MT),30109,1026,Leisure and hospitality,2015,2,6,52.0,51.0,54.0,52.3,196888.0,False
 Wibaux (MT),30109,1026,Leisure and hospitality,2015,3,6,50.0,52.0,47.0,49.7,216938.0,False
@@ -2969,6 +3034,7 @@ Wibaux (MT),30109,1026,Leisure and hospitality,2025,2,5,38.0,41.0,43.0,40.7,1169
 Wibaux (MT),30109,1026,Leisure and hospitality,2025,3,4,49.0,42.0,38.0,43.0,126173.0,False
 Wibaux (MT),30109,1026,Leisure and hospitality,2025,4,4,43.0,31.0,26.0,33.3,103434.0,False
 Wibaux (MT),30109,1026,Leisure and hospitality,2026,1,4,31.0,30.0,29.0,30.0,80511.0,False
+Wibaux (MT),30109,1026,Leisure and hospitality,2026,2,4,37.0,35.0,32.0,34.7,101588.0,False
 Wibaux (MT),30109,72,Accommodation and food services,2015,1,3,,,,,,True
 Wibaux (MT),30109,72,Accommodation and food services,2015,2,3,19.0,19.0,20.0,19.3,53709.0,False
 Wibaux (MT),30109,72,Accommodation and food services,2015,3,3,18.0,18.0,16.0,17.3,63465.0,False
@@ -3014,6 +3080,7 @@ Wibaux (MT),30109,72,Accommodation and food services,2025,2,5,38.0,41.0,43.0,40.
 Wibaux (MT),30109,72,Accommodation and food services,2025,3,4,49.0,42.0,38.0,43.0,126173.0,False
 Wibaux (MT),30109,72,Accommodation and food services,2025,4,4,43.0,31.0,26.0,33.3,103434.0,False
 Wibaux (MT),30109,72,Accommodation and food services,2026,1,4,31.0,30.0,29.0,30.0,80511.0,False
+Wibaux (MT),30109,72,Accommodation and food services,2026,2,4,37.0,35.0,32.0,34.7,101588.0,False
 Wibaux (MT),30109,721,Accommodation,2015,1,1,,,,,,True
 Wibaux (MT),30109,721,Accommodation,2015,2,1,,,,,,True
 Wibaux (MT),30109,721,Accommodation,2015,3,1,,,,,,True
@@ -3095,3 +3162,4 @@ Wibaux (MT),30109,722,Food services and drinking places,2025,2,5,38.0,41.0,43.0,
 Wibaux (MT),30109,722,Food services and drinking places,2025,3,4,49.0,42.0,38.0,43.0,126173.0,False
 Wibaux (MT),30109,722,Food services and drinking places,2025,4,4,43.0,31.0,26.0,33.3,103434.0,False
 Wibaux (MT),30109,722,Food services and drinking places,2026,1,4,31.0,30.0,29.0,30.0,80511.0,False
+Wibaux (MT),30109,722,Food services and drinking places,2026,2,4,37.0,35.0,32.0,34.7,101588.0,False

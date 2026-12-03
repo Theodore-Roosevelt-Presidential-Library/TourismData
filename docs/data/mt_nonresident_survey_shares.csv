@@ -924,6 +924,53 @@ year,quarter,dimension,value,weighted_visitors,share
 2026,2,entry_point,Wildhorse,0.9,0.0005
 2026,2,entry_point,Grant,0.4,0.0002
 2026,2,entry_point,Opheim,0.2,0.0001
+2026,3,entry_point,Superior,339.2,0.1261
+2026,3,entry_point,West Yellowstone,308.0,0.1145
+2026,3,entry_point,Gardiner,215.5,0.0801
+2026,3,entry_point,Lodge Grass,188.2,0.07
+2026,3,entry_point,Bozeman Air,181.6,0.0675
+2026,3,entry_point,Monida,149.8,0.0557
+2026,3,entry_point,Wibaux/Beach,138.3,0.0514
+2026,3,entry_point,Fairview,115.1,0.0428
+2026,3,entry_point,Targhee Pass,112.0,0.0416
+2026,3,entry_point,Alzada,90.3,0.0336
+2026,3,entry_point,Kalispell Air,75.5,0.028
+2026,3,entry_point,Raynolds Pass,74.5,0.0277
+2026,3,entry_point,Troy,74.1,0.0276
+2026,3,entry_point,Bridger 72,56.5,0.021
+2026,3,entry_point,Bridger 310,56.0,0.0208
+2026,3,entry_point,Missoula Air,52.9,0.0197
+2026,3,entry_point,Rooseville,47.0,0.0175
+2026,3,entry_point,Billings Air,46.6,0.0173
+2026,3,entry_point,Sula,45.4,0.0169
+2026,3,entry_point,Culbertson/Bainville,39.8,0.0148
+2026,3,entry_point,Heron,33.9,0.0126
+2026,3,entry_point,Red Lodge,32.9,0.0122
+2026,3,entry_point,Sweetgrass,31.2,0.0116
+2026,3,entry_point,Sidney,31.0,0.0115
+2026,3,entry_point,Biddle,29.1,0.0108
+2026,3,entry_point,Great Falls Air,17.7,0.0066
+2026,3,entry_point,Baker,17.5,0.0065
+2026,3,entry_point,Lolo,15.7,0.0058
+2026,3,entry_point,Piegan,12.4,0.0046
+2026,3,entry_point,Chief Mountain,11.4,0.0042
+2026,3,entry_point,Helena Air,8.2,0.0031
+2026,3,entry_point,Decker,8.0,0.003
+2026,3,entry_point,Other MT road,7.0,0.0026
+2026,3,entry_point,Raymond,4.8,0.0018
+2026,3,entry_point,Westby,4.0,0.0015
+2026,3,entry_point,Del Bonita,3.5,0.0013
+2026,3,entry_point,West Yellowstone Air,3.4,0.0013
+2026,3,entry_point,Thompson Falls,2.8,0.001
+2026,3,entry_point,Willow Creek,2.1,0.0008
+2026,3,entry_point,Butte Air,1.6,0.0006
+2026,3,entry_point,N Fk Rd Trail Creek Stn,1.0,0.0004
+2026,3,entry_point,Train from ID,1.0,0.0004
+2026,3,entry_point,Wildhorse,1.1,0.0004
+2026,3,entry_point,Grant,0.9,0.0003
+2026,3,entry_point,Turner,0.7,0.0003
+2026,3,entry_point,Scobey,0.6,0.0002
+2026,3,entry_point,Witlash,0.1,0.0
 2021,1,origin,North Dakota,201.0,0.1887
 2021,1,origin,Washington,152.5,0.1431
 2021,1,origin,Idaho,113.7,0.1067
@@ -2290,3 +2337,80 @@ year,quarter,dimension,value,weighted_visitors,share
 2026,2,origin,Netherlands,0.6,0.0003
 2026,2,origin,"Quebec, Canada",0.5,0.0003
 2026,2,origin,Maine,0.3,0.0002
+2026,3,origin,Washington,335.7,0.1238
+2026,3,origin,Idaho,253.1,0.0934
+2026,3,origin,California,169.7,0.0626
+2026,3,origin,North Dakota,153.1,0.0565
+2026,3,origin,Colorado,147.2,0.0543
+2026,3,origin,Wyoming,146.6,0.0541
+2026,3,origin,Minnesota,131.3,0.0484
+2026,3,origin,Texas,102.9,0.0379
+2026,3,origin,Utah,98.8,0.0364
+2026,3,origin,Wisconsin,87.1,0.0321
+2026,3,origin,Oregon,75.7,0.0279
+2026,3,origin,Arizona,66.9,0.0247
+2026,3,origin,Illinois,56.2,0.0207
+2026,3,origin,Florida,55.4,0.0204
+2026,3,origin,"Alberta, Canada",52.7,0.0194
+2026,3,origin,Ohio,46.2,0.017
+2026,3,origin,Tennessee,43.9,0.0162
+2026,3,origin,North Carolina,43.2,0.016
+2026,3,origin,Missouri,37.8,0.0139
+2026,3,origin,Georgia,36.3,0.0134
+2026,3,origin,Virginia,35.4,0.013
+2026,3,origin,Iowa,31.3,0.0115
+2026,3,origin,Oklahoma,31.3,0.0115
+2026,3,origin,South Dakota,31.3,0.0115
+2026,3,origin,Nevada,30.9,0.0114
+2026,3,origin,New York,30.4,0.0112
+2026,3,origin,Michigan,29.5,0.0109
+2026,3,origin,Pennsylvania,28.8,0.0106
+2026,3,origin,Indiana,22.9,0.0085
+2026,3,origin,New Mexico,21.5,0.0079
+2026,3,origin,"British Columbia, Canada",19.9,0.0074
+2026,3,origin,Arkansas,19.1,0.007
+2026,3,origin,Alabama,18.0,0.0066
+2026,3,origin,South Carolina,16.7,0.0062
+2026,3,origin,New Jersey,16.1,0.0059
+2026,3,origin,Maryland,15.9,0.0058
+2026,3,origin,France,15.4,0.0057
+2026,3,origin,"Saskatchewan, Canada",15.0,0.0055
+2026,3,origin,Kansas,10.6,0.0039
+2026,3,origin,Kentucky,10.5,0.0039
+2026,3,origin,Massachusetts,9.6,0.0035
+2026,3,origin,Nebraska,9.4,0.0035
+2026,3,origin,Alaska,9.0,0.0033
+2026,3,origin,Maine,8.9,0.0033
+2026,3,origin,Connecticut,8.6,0.0032
+2026,3,origin,"Ontario, Canada",8.4,0.0031
+2026,3,origin,Vermont,6.1,0.0023
+2026,3,origin,Louisiana,6.0,0.0022
+2026,3,origin,Australia,5.8,0.0021
+2026,3,origin,Mississippi,5.6,0.0021
+2026,3,origin,"Washington, D.C.",4.6,0.0017
+2026,3,origin,"Manitoba, Canada",4.3,0.0016
+2026,3,origin,Italy,3.5,0.0013
+2026,3,origin,Rhode Island,3.3,0.0012
+2026,3,origin,"Quebec, Canada",2.9,0.0011
+2026,3,origin,Czech Republic,2.8,0.001
+2026,3,origin,Hawaii,2.7,0.001
+2026,3,origin,New Hampshire,2.3,0.0009
+2026,3,origin,Germany,2.3,0.0008
+2026,3,origin,Ireland,2.2,0.0008
+2026,3,origin,Britain,1.6,0.0006
+2026,3,origin,Poland,1.2,0.0005
+2026,3,origin,West Virginia,1.4,0.0005
+2026,3,origin,Israel,1.0,0.0004
+2026,3,origin,Japan,1.1,0.0004
+2026,3,origin,South Africa,1.0,0.0004
+2026,3,origin,Belgium,0.5,0.0002
+2026,3,origin,Costa Rica,0.5,0.0002
+2026,3,origin,Mexico,0.7,0.0002
+2026,3,origin,Singapore,0.5,0.0002
+2026,3,origin,Spain,0.5,0.0002
+2026,3,origin,Sweden,0.5,0.0002
+2026,3,origin,Switzerland,0.5,0.0002
+2026,3,origin,Austria,0.3,0.0001
+2026,3,origin,Brazil,0.3,0.0001
+2026,3,origin,Norway,0.3,0.0001
+2026,3,origin,"Nova Scotia, Canada",0.3,0.0001
