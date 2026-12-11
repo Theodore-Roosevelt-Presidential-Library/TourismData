@@ -4345,4 +4345,5 @@ date,aqi,category,main_pollutant,pm25,source
 2026-12-06,28.0,Good,OZONE-8HR,2.1,airnow
 2026-12-07,29.0,Good,OZONE-8HR,1.2,airnow
 2026-12-08,30.0,Good,OZONE-8HR,,airnow
-2026-12-09,28.0,Good,OZONE-8HR,,airnow
+2026-12-09,28.0,Good,OZONE-8HR,0.3,airnow
+2026-12-10,28.0,Good,OZONE-8HR,0.5,airnow
