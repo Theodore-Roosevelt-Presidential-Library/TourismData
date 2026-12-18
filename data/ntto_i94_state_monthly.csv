@@ -35472,3 +35472,618 @@ year,month,state,region,arrivals,status
 2026,10,Wyoming,South America,70,preliminary
 2026,10,Wyoming,Total Overseas,807,preliminary
 2026,10,Wyoming,Western Europe,459,preliminary
+2026,11,Alabama,Africa,65,preliminary
+2026,11,Alabama,Asia,1865,preliminary
+2026,11,Alabama,Caribbean,209,preliminary
+2026,11,Alabama,Central America,335,preliminary
+2026,11,Alabama,Eastern Europe,190,preliminary
+2026,11,Alabama,Mexico Excl Land,718,preliminary
+2026,11,Alabama,Middle East,150,preliminary
+2026,11,Alabama,Oceania,122,preliminary
+2026,11,Alabama,South America,429,preliminary
+2026,11,Alabama,Total Overseas,5512,preliminary
+2026,11,Alabama,Western Europe,2147,preliminary
+2026,11,Alaska,Africa,15,preliminary
+2026,11,Alaska,Asia,580,preliminary
+2026,11,Alaska,Caribbean,44,preliminary
+2026,11,Alaska,Central America,36,preliminary
+2026,11,Alaska,Eastern Europe,65,preliminary
+2026,11,Alaska,Mexico Excl Land,155,preliminary
+2026,11,Alaska,Middle East,39,preliminary
+2026,11,Alaska,Oceania,97,preliminary
+2026,11,Alaska,South America,99,preliminary
+2026,11,Alaska,Total Overseas,1308,preliminary
+2026,11,Alaska,Western Europe,333,preliminary
+2026,11,Arizona,Africa,237,preliminary
+2026,11,Arizona,Asia,7151,preliminary
+2026,11,Arizona,Caribbean,296,preliminary
+2026,11,Arizona,Central America,668,preliminary
+2026,11,Arizona,Eastern Europe,654,preliminary
+2026,11,Arizona,Mexico Excl Land,5552,preliminary
+2026,11,Arizona,Middle East,624,preliminary
+2026,11,Arizona,Oceania,882,preliminary
+2026,11,Arizona,South America,1497,preliminary
+2026,11,Arizona,Total Overseas,19650,preliminary
+2026,11,Arizona,Western Europe,7641,preliminary
+2026,11,Arkansas,Africa,47,preliminary
+2026,11,Arkansas,Asia,516,preliminary
+2026,11,Arkansas,Caribbean,60,preliminary
+2026,11,Arkansas,Central America,257,preliminary
+2026,11,Arkansas,Eastern Europe,69,preliminary
+2026,11,Arkansas,Mexico Excl Land,481,preliminary
+2026,11,Arkansas,Middle East,50,preliminary
+2026,11,Arkansas,Oceania,56,preliminary
+2026,11,Arkansas,South America,232,preliminary
+2026,11,Arkansas,Total Overseas,2012,preliminary
+2026,11,Arkansas,Western Europe,725,preliminary
+2026,11,California,Africa,1774,preliminary
+2026,11,California,Asia,103526,preliminary
+2026,11,California,Caribbean,1559,preliminary
+2026,11,California,Central America,17527,preliminary
+2026,11,California,Eastern Europe,10156,preliminary
+2026,11,California,Mexico Excl Land,48328,preliminary
+2026,11,California,Middle East,11075,preliminary
+2026,11,California,Oceania,17933,preliminary
+2026,11,California,South America,21130,preliminary
+2026,11,California,Total Overseas,270240,preliminary
+2026,11,California,Western Europe,85560,preliminary
+2026,11,Colorado,Africa,243,preliminary
+2026,11,Colorado,Asia,2549,preliminary
+2026,11,Colorado,Caribbean,273,preliminary
+2026,11,Colorado,Central America,1189,preliminary
+2026,11,Colorado,Eastern Europe,635,preliminary
+2026,11,Colorado,Mexico Excl Land,4885,preliminary
+2026,11,Colorado,Middle East,540,preliminary
+2026,11,Colorado,Oceania,854,preliminary
+2026,11,Colorado,South America,1867,preliminary
+2026,11,Colorado,Total Overseas,14886,preliminary
+2026,11,Colorado,Western Europe,6736,preliminary
+2026,11,Connecticut,Africa,611,preliminary
+2026,11,Connecticut,Asia,3148,preliminary
+2026,11,Connecticut,Caribbean,1395,preliminary
+2026,11,Connecticut,Central America,666,preliminary
+2026,11,Connecticut,Eastern Europe,636,preliminary
+2026,11,Connecticut,Mexico Excl Land,546,preliminary
+2026,11,Connecticut,Middle East,569,preliminary
+2026,11,Connecticut,Oceania,270,preliminary
+2026,11,Connecticut,South America,1861,preliminary
+2026,11,Connecticut,Total Overseas,14224,preliminary
+2026,11,Connecticut,Western Europe,5068,preliminary
+2026,11,Delaware,Africa,49,preliminary
+2026,11,Delaware,Asia,426,preliminary
+2026,11,Delaware,Caribbean,164,preliminary
+2026,11,Delaware,Central America,130,preliminary
+2026,11,Delaware,Eastern Europe,78,preliminary
+2026,11,Delaware,Mexico Excl Land,166,preliminary
+2026,11,Delaware,Middle East,59,preliminary
+2026,11,Delaware,Oceania,24,preliminary
+2026,11,Delaware,South America,209,preliminary
+2026,11,Delaware,Total Overseas,1849,preliminary
+2026,11,Delaware,Western Europe,710,preliminary
+2026,11,District of Columbia,Africa,555,preliminary
+2026,11,District of Columbia,Asia,3373,preliminary
+2026,11,District of Columbia,Caribbean,305,preliminary
+2026,11,District of Columbia,Central America,889,preliminary
+2026,11,District of Columbia,Eastern Europe,798,preliminary
+2026,11,District of Columbia,Mexico Excl Land,1301,preliminary
+2026,11,District of Columbia,Middle East,1368,preliminary
+2026,11,District of Columbia,Oceania,285,preliminary
+2026,11,District of Columbia,South America,2039,preliminary
+2026,11,District of Columbia,Total Overseas,17975,preliminary
+2026,11,District of Columbia,Western Europe,8363,preliminary
+2026,11,Florida,Africa,2580,preliminary
+2026,11,Florida,Asia,18031,preliminary
+2026,11,Florida,Caribbean,58969,preliminary
+2026,11,Florida,Central America,46945,preliminary
+2026,11,Florida,Eastern Europe,17506,preliminary
+2026,11,Florida,Mexico Excl Land,41358,preliminary
+2026,11,Florida,Middle East,12560,preliminary
+2026,11,Florida,Oceania,4755,preliminary
+2026,11,Florida,South America,228315,preliminary
+2026,11,Florida,Total Overseas,561254,preliminary
+2026,11,Florida,Western Europe,171593,preliminary
+2026,11,Georgia,Africa,1090,preliminary
+2026,11,Georgia,Asia,8566,preliminary
+2026,11,Georgia,Caribbean,3667,preliminary
+2026,11,Georgia,Central America,2714,preliminary
+2026,11,Georgia,Eastern Europe,1009,preliminary
+2026,11,Georgia,Mexico Excl Land,4369,preliminary
+2026,11,Georgia,Middle East,851,preliminary
+2026,11,Georgia,Oceania,583,preliminary
+2026,11,Georgia,South America,4925,preliminary
+2026,11,Georgia,Total Overseas,36465,preliminary
+2026,11,Georgia,Western Europe,13060,preliminary
+2026,11,Grand Total,Africa,24594,preliminary
+2026,11,Grand Total,Asia,543268,preliminary
+2026,11,Grand Total,Caribbean,132277,preliminary
+2026,11,Grand Total,Central America,132729,preliminary
+2026,11,Grand Total,Eastern Europe,76511,preliminary
+2026,11,Grand Total,Mexico Excl Land,288684,preliminary
+2026,11,Grand Total,Middle East,86235,preliminary
+2026,11,Grand Total,Oceania,67235,preliminary
+2026,11,Grand Total,South America,405442,preliminary
+2026,11,Grand Total,Total Overseas,2289787,preliminary
+2026,11,Grand Total,Western Europe,821496,preliminary
+2026,11,Guam,Africa,5,preliminary
+2026,11,Guam,Asia,25762,preliminary
+2026,11,Guam,Central America,10,preliminary
+2026,11,Guam,Eastern Europe,39,preliminary
+2026,11,Guam,Mexico Excl Land,15,preliminary
+2026,11,Guam,Middle East,6,preliminary
+2026,11,Guam,Oceania,85,preliminary
+2026,11,Guam,South America,13,preliminary
+2026,11,Guam,Total Overseas,26014,preliminary
+2026,11,Guam,Western Europe,94,preliminary
+2026,11,Hawaii,Africa,57,preliminary
+2026,11,Hawaii,Asia,66033,preliminary
+2026,11,Hawaii,Caribbean,35,preliminary
+2026,11,Hawaii,Central America,90,preliminary
+2026,11,Hawaii,Eastern Europe,824,preliminary
+2026,11,Hawaii,Mexico Excl Land,523,preliminary
+2026,11,Hawaii,Middle East,168,preliminary
+2026,11,Hawaii,Oceania,6764,preliminary
+2026,11,Hawaii,South America,596,preliminary
+2026,11,Hawaii,Total Overseas,79280,preliminary
+2026,11,Hawaii,Western Europe,4713,preliminary
+2026,11,Idaho,Africa,21,preliminary
+2026,11,Idaho,Asia,593,preliminary
+2026,11,Idaho,Caribbean,16,preliminary
+2026,11,Idaho,Central America,59,preliminary
+2026,11,Idaho,Eastern Europe,67,preliminary
+2026,11,Idaho,Mexico Excl Land,268,preliminary
+2026,11,Idaho,Middle East,51,preliminary
+2026,11,Idaho,Oceania,104,preliminary
+2026,11,Idaho,South America,111,preliminary
+2026,11,Idaho,Total Overseas,1553,preliminary
+2026,11,Idaho,Western Europe,531,preliminary
+2026,11,Illinois,Africa,647,preliminary
+2026,11,Illinois,Asia,16141,preliminary
+2026,11,Illinois,Caribbean,728,preliminary
+2026,11,Illinois,Central America,2479,preliminary
+2026,11,Illinois,Eastern Europe,4226,preliminary
+2026,11,Illinois,Mexico Excl Land,16332,preliminary
+2026,11,Illinois,Middle East,2900,preliminary
+2026,11,Illinois,Oceania,1195,preliminary
+2026,11,Illinois,South America,7397,preliminary
+2026,11,Illinois,Total Overseas,61649,preliminary
+2026,11,Illinois,Western Europe,25936,preliminary
+2026,11,Indiana,Africa,118,preliminary
+2026,11,Indiana,Asia,2833,preliminary
+2026,11,Indiana,Caribbean,230,preliminary
+2026,11,Indiana,Central America,660,preliminary
+2026,11,Indiana,Eastern Europe,292,preliminary
+2026,11,Indiana,Mexico Excl Land,1658,preliminary
+2026,11,Indiana,Middle East,210,preliminary
+2026,11,Indiana,Oceania,184,preliminary
+2026,11,Indiana,South America,967,preliminary
+2026,11,Indiana,Total Overseas,9093,preliminary
+2026,11,Indiana,Western Europe,3599,preliminary
+2026,11,Iowa,Africa,38,preliminary
+2026,11,Iowa,Asia,432,preliminary
+2026,11,Iowa,Caribbean,37,preliminary
+2026,11,Iowa,Central America,142,preliminary
+2026,11,Iowa,Eastern Europe,62,preliminary
+2026,11,Iowa,Mexico Excl Land,364,preliminary
+2026,11,Iowa,Middle East,45,preliminary
+2026,11,Iowa,Oceania,47,preliminary
+2026,11,Iowa,South America,263,preliminary
+2026,11,Iowa,Total Overseas,2032,preliminary
+2026,11,Iowa,Western Europe,966,preliminary
+2026,11,Kansas,Africa,49,preliminary
+2026,11,Kansas,Asia,600,preliminary
+2026,11,Kansas,Caribbean,73,preliminary
+2026,11,Kansas,Central America,198,preliminary
+2026,11,Kansas,Eastern Europe,98,preliminary
+2026,11,Kansas,Mexico Excl Land,446,preliminary
+2026,11,Kansas,Middle East,61,preliminary
+2026,11,Kansas,Oceania,65,preliminary
+2026,11,Kansas,South America,324,preliminary
+2026,11,Kansas,Total Overseas,2369,preliminary
+2026,11,Kansas,Western Europe,901,preliminary
+2026,11,Kentucky,Africa,62,preliminary
+2026,11,Kentucky,Asia,1428,preliminary
+2026,11,Kentucky,Caribbean,102,preliminary
+2026,11,Kentucky,Central America,251,preliminary
+2026,11,Kentucky,Eastern Europe,113,preliminary
+2026,11,Kentucky,Mexico Excl Land,838,preliminary
+2026,11,Kentucky,Middle East,114,preliminary
+2026,11,Kentucky,Oceania,96,preliminary
+2026,11,Kentucky,South America,280,preliminary
+2026,11,Kentucky,Total Overseas,4140,preliminary
+2026,11,Kentucky,Western Europe,1694,preliminary
+2026,11,Louisiana,Africa,136,preliminary
+2026,11,Louisiana,Asia,2041,preliminary
+2026,11,Louisiana,Caribbean,638,preliminary
+2026,11,Louisiana,Central America,1309,preliminary
+2026,11,Louisiana,Eastern Europe,346,preliminary
+2026,11,Louisiana,Mexico Excl Land,981,preliminary
+2026,11,Louisiana,Middle East,308,preliminary
+2026,11,Louisiana,Oceania,634,preliminary
+2026,11,Louisiana,South America,913,preliminary
+2026,11,Louisiana,Total Overseas,11284,preliminary
+2026,11,Louisiana,Western Europe,4959,preliminary
+2026,11,Maine,Africa,23,preliminary
+2026,11,Maine,Asia,192,preliminary
+2026,11,Maine,Caribbean,32,preliminary
+2026,11,Maine,Central America,50,preliminary
+2026,11,Maine,Eastern Europe,67,preliminary
+2026,11,Maine,Mexico Excl Land,133,preliminary
+2026,11,Maine,Middle East,48,preliminary
+2026,11,Maine,Oceania,38,preliminary
+2026,11,Maine,South America,90,preliminary
+2026,11,Maine,Total Overseas,1325,preliminary
+2026,11,Maine,Western Europe,785,preliminary
+2026,11,Maryland,Africa,1003,preliminary
+2026,11,Maryland,Asia,2994,preliminary
+2026,11,Maryland,Caribbean,1323,preliminary
+2026,11,Maryland,Central America,2834,preliminary
+2026,11,Maryland,Eastern Europe,459,preliminary
+2026,11,Maryland,Mexico Excl Land,731,preliminary
+2026,11,Maryland,Middle East,776,preliminary
+2026,11,Maryland,Oceania,297,preliminary
+2026,11,Maryland,South America,2158,preliminary
+2026,11,Maryland,Total Overseas,17764,preliminary
+2026,11,Maryland,Western Europe,5920,preliminary
+2026,11,Massachusetts,Africa,804,preliminary
+2026,11,Massachusetts,Asia,14384,preliminary
+2026,11,Massachusetts,Caribbean,4312,preliminary
+2026,11,Massachusetts,Central America,2210,preliminary
+2026,11,Massachusetts,Eastern Europe,2008,preliminary
+2026,11,Massachusetts,Mexico Excl Land,3001,preliminary
+2026,11,Massachusetts,Middle East,2755,preliminary
+2026,11,Massachusetts,Oceania,892,preliminary
+2026,11,Massachusetts,South America,6203,preliminary
+2026,11,Massachusetts,Total Overseas,59704,preliminary
+2026,11,Massachusetts,Western Europe,26136,preliminary
+2026,11,Michigan,Africa,214,preliminary
+2026,11,Michigan,Asia,6408,preliminary
+2026,11,Michigan,Caribbean,276,preliminary
+2026,11,Michigan,Central America,365,preliminary
+2026,11,Michigan,Eastern Europe,734,preliminary
+2026,11,Michigan,Mexico Excl Land,2558,preliminary
+2026,11,Michigan,Middle East,554,preliminary
+2026,11,Michigan,Oceania,266,preliminary
+2026,11,Michigan,South America,1125,preliminary
+2026,11,Michigan,Total Overseas,15997,preliminary
+2026,11,Michigan,Western Europe,6055,preliminary
+2026,11,Minnesota,Africa,181,preliminary
+2026,11,Minnesota,Asia,1935,preliminary
+2026,11,Minnesota,Caribbean,139,preliminary
+2026,11,Minnesota,Central America,371,preliminary
+2026,11,Minnesota,Eastern Europe,265,preliminary
+2026,11,Minnesota,Mexico Excl Land,797,preliminary
+2026,11,Minnesota,Middle East,284,preliminary
+2026,11,Minnesota,Oceania,257,preliminary
+2026,11,Minnesota,South America,691,preliminary
+2026,11,Minnesota,Total Overseas,7363,preliminary
+2026,11,Minnesota,Western Europe,3240,preliminary
+2026,11,Mississippi,Africa,19,preliminary
+2026,11,Mississippi,Asia,286,preliminary
+2026,11,Mississippi,Caribbean,65,preliminary
+2026,11,Mississippi,Central America,144,preliminary
+2026,11,Mississippi,Eastern Europe,63,preliminary
+2026,11,Mississippi,Mexico Excl Land,270,preliminary
+2026,11,Mississippi,Middle East,43,preliminary
+2026,11,Mississippi,Oceania,48,preliminary
+2026,11,Mississippi,South America,150,preliminary
+2026,11,Mississippi,Total Overseas,1383,preliminary
+2026,11,Mississippi,Western Europe,565,preliminary
+2026,11,Missouri,Africa,95,preliminary
+2026,11,Missouri,Asia,1169,preliminary
+2026,11,Missouri,Caribbean,151,preliminary
+2026,11,Missouri,Central America,335,preliminary
+2026,11,Missouri,Eastern Europe,240,preliminary
+2026,11,Missouri,Mexico Excl Land,715,preliminary
+2026,11,Missouri,Middle East,146,preliminary
+2026,11,Missouri,Oceania,163,preliminary
+2026,11,Missouri,South America,617,preliminary
+2026,11,Missouri,Total Overseas,5217,preliminary
+2026,11,Missouri,Western Europe,2301,preliminary
+2026,11,Montana,Africa,21,preliminary
+2026,11,Montana,Asia,126,preliminary
+2026,11,Montana,Caribbean,16,preliminary
+2026,11,Montana,Central America,36,preliminary
+2026,11,Montana,Eastern Europe,27,preliminary
+2026,11,Montana,Mexico Excl Land,81,preliminary
+2026,11,Montana,Middle East,14,preliminary
+2026,11,Montana,Oceania,62,preliminary
+2026,11,Montana,South America,65,preliminary
+2026,11,Montana,Total Overseas,635,preliminary
+2026,11,Montana,Western Europe,268,preliminary
+2026,11,Nebraska,Africa,76,preliminary
+2026,11,Nebraska,Asia,381,preliminary
+2026,11,Nebraska,Caribbean,465,preliminary
+2026,11,Nebraska,Central America,197,preliminary
+2026,11,Nebraska,Eastern Europe,50,preliminary
+2026,11,Nebraska,Mexico Excl Land,445,preliminary
+2026,11,Nebraska,Middle East,65,preliminary
+2026,11,Nebraska,Oceania,72,preliminary
+2026,11,Nebraska,South America,652,preliminary
+2026,11,Nebraska,Total Overseas,2788,preliminary
+2026,11,Nebraska,Western Europe,830,preliminary
+2026,11,Nevada,Africa,431,preliminary
+2026,11,Nevada,Asia,19712,preliminary
+2026,11,Nevada,Caribbean,973,preliminary
+2026,11,Nevada,Central America,3010,preliminary
+2026,11,Nevada,Eastern Europe,2156,preliminary
+2026,11,Nevada,Mexico Excl Land,28168,preliminary
+2026,11,Nevada,Middle East,2870,preliminary
+2026,11,Nevada,Oceania,3420,preliminary
+2026,11,Nevada,South America,10695,preliminary
+2026,11,Nevada,Total Overseas,76421,preliminary
+2026,11,Nevada,Western Europe,33154,preliminary
+2026,11,New Hampshire,Africa,22,preliminary
+2026,11,New Hampshire,Asia,373,preliminary
+2026,11,New Hampshire,Caribbean,117,preliminary
+2026,11,New Hampshire,Central America,50,preliminary
+2026,11,New Hampshire,Eastern Europe,110,preliminary
+2026,11,New Hampshire,Mexico Excl Land,111,preliminary
+2026,11,New Hampshire,Middle East,121,preliminary
+2026,11,New Hampshire,Oceania,36,preliminary
+2026,11,New Hampshire,South America,234,preliminary
+2026,11,New Hampshire,Total Overseas,2217,preliminary
+2026,11,New Hampshire,Western Europe,1154,preliminary
+2026,11,New Jersey,Africa,837,preliminary
+2026,11,New Jersey,Asia,14952,preliminary
+2026,11,New Jersey,Caribbean,8384,preliminary
+2026,11,New Jersey,Central America,4123,preliminary
+2026,11,New Jersey,Eastern Europe,3017,preliminary
+2026,11,New Jersey,Mexico Excl Land,3193,preliminary
+2026,11,New Jersey,Middle East,4764,preliminary
+2026,11,New Jersey,Oceania,921,preliminary
+2026,11,New Jersey,South America,11001,preliminary
+2026,11,New Jersey,Total Overseas,70499,preliminary
+2026,11,New Jersey,Western Europe,22500,preliminary
+2026,11,New Mexico,Africa,12,preliminary
+2026,11,New Mexico,Asia,234,preliminary
+2026,11,New Mexico,Caribbean,21,preliminary
+2026,11,New Mexico,Central America,109,preliminary
+2026,11,New Mexico,Eastern Europe,37,preliminary
+2026,11,New Mexico,Mexico Excl Land,197,preliminary
+2026,11,New Mexico,Middle East,28,preliminary
+2026,11,New Mexico,Oceania,56,preliminary
+2026,11,New Mexico,South America,147,preliminary
+2026,11,New Mexico,Total Overseas,1246,preliminary
+2026,11,New Mexico,Western Europe,602,preliminary
+2026,11,New York,Africa,3492,preliminary
+2026,11,New York,Asia,46982,preliminary
+2026,11,New York,Caribbean,23048,preliminary
+2026,11,New York,Central America,9306,preliminary
+2026,11,New York,Eastern Europe,13990,preliminary
+2026,11,New York,Mexico Excl Land,21932,preliminary
+2026,11,New York,Middle East,26513,preliminary
+2026,11,New York,Oceania,8265,preliminary
+2026,11,New York,South America,46044,preliminary
+2026,11,New York,Total Overseas,398213,preliminary
+2026,11,New York,Western Europe,220573,preliminary
+2026,11,North Carolina,Africa,343,preliminary
+2026,11,North Carolina,Asia,4032,preliminary
+2026,11,North Carolina,Caribbean,1481,preliminary
+2026,11,North Carolina,Central America,1928,preliminary
+2026,11,North Carolina,Eastern Europe,764,preliminary
+2026,11,North Carolina,Mexico Excl Land,3218,preliminary
+2026,11,North Carolina,Middle East,533,preliminary
+2026,11,North Carolina,Oceania,406,preliminary
+2026,11,North Carolina,South America,2636,preliminary
+2026,11,North Carolina,Total Overseas,21716,preliminary
+2026,11,North Carolina,Western Europe,9593,preliminary
+2026,11,North Dakota,Africa,27,preliminary
+2026,11,North Dakota,Asia,161,preliminary
+2026,11,North Dakota,Caribbean,14,preliminary
+2026,11,North Dakota,Central America,11,preliminary
+2026,11,North Dakota,Eastern Europe,16,preliminary
+2026,11,North Dakota,Mexico Excl Land,54,preliminary
+2026,11,North Dakota,Middle East,17,preliminary
+2026,11,North Dakota,Oceania,12,preliminary
+2026,11,North Dakota,South America,48,preliminary
+2026,11,North Dakota,Total Overseas,501,preliminary
+2026,11,North Dakota,Western Europe,195,preliminary
+2026,11,Not Reported,Africa,3583,preliminary
+2026,11,Not Reported,Asia,96291,preliminary
+2026,11,Not Reported,Caribbean,7402,preliminary
+2026,11,Not Reported,Central America,7792,preliminary
+2026,11,Not Reported,Eastern Europe,6055,preliminary
+2026,11,Not Reported,Mexico Excl Land,20714,preliminary
+2026,11,Not Reported,Middle East,5542,preliminary
+2026,11,Not Reported,Oceania,7925,preliminary
+2026,11,Not Reported,South America,19181,preliminary
+2026,11,Not Reported,Total Overseas,198338,preliminary
+2026,11,Not Reported,Western Europe,44567,preliminary
+2026,11,Ohio,Africa,276,preliminary
+2026,11,Ohio,Asia,3708,preliminary
+2026,11,Ohio,Caribbean,450,preliminary
+2026,11,Ohio,Central America,704,preliminary
+2026,11,Ohio,Eastern Europe,495,preliminary
+2026,11,Ohio,Mexico Excl Land,1481,preliminary
+2026,11,Ohio,Middle East,507,preliminary
+2026,11,Ohio,Oceania,288,preliminary
+2026,11,Ohio,South America,1186,preliminary
+2026,11,Ohio,Total Overseas,13039,preliminary
+2026,11,Ohio,Western Europe,5425,preliminary
+2026,11,Oklahoma,Africa,62,preliminary
+2026,11,Oklahoma,Asia,498,preliminary
+2026,11,Oklahoma,Caribbean,82,preliminary
+2026,11,Oklahoma,Central America,372,preliminary
+2026,11,Oklahoma,Eastern Europe,99,preliminary
+2026,11,Oklahoma,Mexico Excl Land,623,preliminary
+2026,11,Oklahoma,Middle East,111,preliminary
+2026,11,Oklahoma,Oceania,171,preliminary
+2026,11,Oklahoma,South America,620,preliminary
+2026,11,Oklahoma,Total Overseas,3275,preliminary
+2026,11,Oklahoma,Western Europe,1260,preliminary
+2026,11,Oregon,Africa,81,preliminary
+2026,11,Oregon,Asia,1896,preliminary
+2026,11,Oregon,Caribbean,81,preliminary
+2026,11,Oregon,Central America,332,preliminary
+2026,11,Oregon,Eastern Europe,170,preliminary
+2026,11,Oregon,Mexico Excl Land,1262,preliminary
+2026,11,Oregon,Middle East,217,preliminary
+2026,11,Oregon,Oceania,233,preliminary
+2026,11,Oregon,South America,430,preliminary
+2026,11,Oregon,Total Overseas,5444,preliminary
+2026,11,Oregon,Western Europe,2004,preliminary
+2026,11,Pennsylvania,Africa,421,preliminary
+2026,11,Pennsylvania,Asia,5189,preliminary
+2026,11,Pennsylvania,Caribbean,3445,preliminary
+2026,11,Pennsylvania,Central America,964,preliminary
+2026,11,Pennsylvania,Eastern Europe,1162,preliminary
+2026,11,Pennsylvania,Mexico Excl Land,1989,preliminary
+2026,11,Pennsylvania,Middle East,1080,preliminary
+2026,11,Pennsylvania,Oceania,439,preliminary
+2026,11,Pennsylvania,South America,2169,preliminary
+2026,11,Pennsylvania,Total Overseas,26184,preliminary
+2026,11,Pennsylvania,Western Europe,11315,preliminary
+2026,11,Puerto Rico,Africa,32,preliminary
+2026,11,Puerto Rico,Asia,201,preliminary
+2026,11,Puerto Rico,Caribbean,5050,preliminary
+2026,11,Puerto Rico,Central America,1110,preliminary
+2026,11,Puerto Rico,Eastern Europe,205,preliminary
+2026,11,Puerto Rico,Mexico Excl Land,815,preliminary
+2026,11,Puerto Rico,Middle East,65,preliminary
+2026,11,Puerto Rico,Oceania,94,preliminary
+2026,11,Puerto Rico,South America,2468,preliminary
+2026,11,Puerto Rico,Total Overseas,13420,preliminary
+2026,11,Puerto Rico,Western Europe,4195,preliminary
+2026,11,Rhode Island,Africa,66,preliminary
+2026,11,Rhode Island,Asia,333,preliminary
+2026,11,Rhode Island,Caribbean,538,preliminary
+2026,11,Rhode Island,Central America,397,preliminary
+2026,11,Rhode Island,Eastern Europe,129,preliminary
+2026,11,Rhode Island,Mexico Excl Land,90,preliminary
+2026,11,Rhode Island,Middle East,82,preliminary
+2026,11,Rhode Island,Oceania,52,preliminary
+2026,11,Rhode Island,South America,271,preliminary
+2026,11,Rhode Island,Total Overseas,3063,preliminary
+2026,11,Rhode Island,Western Europe,1195,preliminary
+2026,11,South Carolina,Africa,98,preliminary
+2026,11,South Carolina,Asia,1064,preliminary
+2026,11,South Carolina,Caribbean,426,preliminary
+2026,11,South Carolina,Central America,629,preliminary
+2026,11,South Carolina,Eastern Europe,464,preliminary
+2026,11,South Carolina,Mexico Excl Land,1162,preliminary
+2026,11,South Carolina,Middle East,157,preliminary
+2026,11,South Carolina,Oceania,205,preliminary
+2026,11,South Carolina,South America,973,preliminary
+2026,11,South Carolina,Total Overseas,8265,preliminary
+2026,11,South Carolina,Western Europe,4249,preliminary
+2026,11,South Dakota,Africa,17,preliminary
+2026,11,South Dakota,Asia,73,preliminary
+2026,11,South Dakota,Caribbean,23,preliminary
+2026,11,South Dakota,Central America,43,preliminary
+2026,11,South Dakota,Eastern Europe,16,preliminary
+2026,11,South Dakota,Mexico Excl Land,64,preliminary
+2026,11,South Dakota,Middle East,6,preliminary
+2026,11,South Dakota,Oceania,9,preliminary
+2026,11,South Dakota,South America,33,preliminary
+2026,11,South Dakota,Total Overseas,393,preliminary
+2026,11,South Dakota,Western Europe,173,preliminary
+2026,11,Tennessee,Africa,188,preliminary
+2026,11,Tennessee,Asia,2395,preliminary
+2026,11,Tennessee,Caribbean,544,preliminary
+2026,11,Tennessee,Central America,1141,preliminary
+2026,11,Tennessee,Eastern Europe,337,preliminary
+2026,11,Tennessee,Mexico Excl Land,2096,preliminary
+2026,11,Tennessee,Middle East,342,preliminary
+2026,11,Tennessee,Oceania,559,preliminary
+2026,11,Tennessee,South America,1173,preliminary
+2026,11,Tennessee,Total Overseas,15221,preliminary
+2026,11,Tennessee,Western Europe,8542,preliminary
+2026,11,Texas,Africa,2125,preliminary
+2026,11,Texas,Asia,29522,preliminary
+2026,11,Texas,Caribbean,2591,preliminary
+2026,11,Texas,Central America,12727,preliminary
+2026,11,Texas,Eastern Europe,2852,preliminary
+2026,11,Texas,Mexico Excl Land,57091,preliminary
+2026,11,Texas,Middle East,4240,preliminary
+2026,11,Texas,Oceania,4829,preliminary
+2026,11,Texas,South America,13664,preliminary
+2026,11,Texas,Total Overseas,108548,preliminary
+2026,11,Texas,Western Europe,35998,preliminary
+2026,11,Utah,Africa,76,preliminary
+2026,11,Utah,Asia,1298,preliminary
+2026,11,Utah,Caribbean,81,preliminary
+2026,11,Utah,Central America,396,preliminary
+2026,11,Utah,Eastern Europe,372,preliminary
+2026,11,Utah,Mexico Excl Land,1430,preliminary
+2026,11,Utah,Middle East,212,preliminary
+2026,11,Utah,Oceania,444,preliminary
+2026,11,Utah,South America,1240,preliminary
+2026,11,Utah,Total Overseas,6551,preliminary
+2026,11,Utah,Western Europe,2432,preliminary
+2026,11,Vermont,Africa,13,preliminary
+2026,11,Vermont,Asia,118,preliminary
+2026,11,Vermont,Caribbean,38,preliminary
+2026,11,Vermont,Central America,17,preliminary
+2026,11,Vermont,Eastern Europe,32,preliminary
+2026,11,Vermont,Mexico Excl Land,28,preliminary
+2026,11,Vermont,Middle East,24,preliminary
+2026,11,Vermont,Oceania,31,preliminary
+2026,11,Vermont,South America,89,preliminary
+2026,11,Vermont,Total Overseas,849,preliminary
+2026,11,Vermont,Western Europe,487,preliminary
+2026,11,Virgin Islands,Africa,209,preliminary
+2026,11,Virgin Islands,Asia,41,preliminary
+2026,11,Virgin Islands,Caribbean,647,preliminary
+2026,11,Virgin Islands,Central America,30,preliminary
+2026,11,Virgin Islands,Eastern Europe,20,preliminary
+2026,11,Virgin Islands,Mexico Excl Land,34,preliminary
+2026,11,Virgin Islands,Middle East,14,preliminary
+2026,11,Virgin Islands,Oceania,40,preliminary
+2026,11,Virgin Islands,South America,107,preliminary
+2026,11,Virgin Islands,Total Overseas,1648,preliminary
+2026,11,Virgin Islands,Western Europe,540,preliminary
+2026,11,Virginia,Africa,777,preliminary
+2026,11,Virginia,Asia,4726,preliminary
+2026,11,Virginia,Caribbean,879,preliminary
+2026,11,Virginia,Central America,3106,preliminary
+2026,11,Virginia,Eastern Europe,878,preliminary
+2026,11,Virginia,Mexico Excl Land,1078,preliminary
+2026,11,Virginia,Middle East,1137,preliminary
+2026,11,Virginia,Oceania,435,preliminary
+2026,11,Virginia,South America,3237,preliminary
+2026,11,Virginia,Total Overseas,23338,preliminary
+2026,11,Virginia,Western Europe,8163,preliminary
+2026,11,Washington,Africa,477,preliminary
+2026,11,Washington,Asia,14668,preliminary
+2026,11,Washington,Caribbean,255,preliminary
+2026,11,Washington,Central America,1044,preliminary
+2026,11,Washington,Eastern Europe,1080,preliminary
+2026,11,Washington,Mexico Excl Land,2535,preliminary
+2026,11,Washington,Middle East,1001,preliminary
+2026,11,Washington,Oceania,1050,preliminary
+2026,11,Washington,South America,1935,preliminary
+2026,11,Washington,Total Overseas,29984,preliminary
+2026,11,Washington,Western Europe,8474,preliminary
+2026,11,West Virginia,Africa,17,preliminary
+2026,11,West Virginia,Asia,122,preliminary
+2026,11,West Virginia,Caribbean,24,preliminary
+2026,11,West Virginia,Central America,61,preliminary
+2026,11,West Virginia,Eastern Europe,47,preliminary
+2026,11,West Virginia,Mexico Excl Land,52,preliminary
+2026,11,West Virginia,Middle East,48,preliminary
+2026,11,West Virginia,Oceania,23,preliminary
+2026,11,West Virginia,South America,69,preliminary
+2026,11,West Virginia,Total Overseas,819,preliminary
+2026,11,West Virginia,Western Europe,408,preliminary
+2026,11,Wisconsin,Africa,73,preliminary
+2026,11,Wisconsin,Asia,1165,preliminary
+2026,11,Wisconsin,Caribbean,103,preliminary
+2026,11,Wisconsin,Central America,214,preliminary
+2026,11,Wisconsin,Eastern Europe,219,preliminary
+2026,11,Wisconsin,Mexico Excl Land,1171,preliminary
+2026,11,Wisconsin,Middle East,167,preliminary
+2026,11,Wisconsin,Oceania,121,preliminary
+2026,11,Wisconsin,South America,538,preliminary
+2026,11,Wisconsin,Total Overseas,5293,preliminary
+2026,11,Wisconsin,Western Europe,2693,preliminary
+2026,11,Wyoming,Africa,4,preliminary
+2026,11,Wyoming,Asia,45,preliminary
+2026,11,Wyoming,Caribbean,1,preliminary
+2026,11,Wyoming,Central America,17,preliminary
+2026,11,Wyoming,Eastern Europe,13,preliminary
+2026,11,Wyoming,Mexico Excl Land,81,preliminary
+2026,11,Wyoming,Middle East,4,preliminary
+2026,11,Wyoming,Oceania,41,preliminary
+2026,11,Wyoming,South America,36,preliminary
+2026,11,Wyoming,Total Overseas,337,preliminary
+2026,11,Wyoming,Western Europe,176,preliminary
