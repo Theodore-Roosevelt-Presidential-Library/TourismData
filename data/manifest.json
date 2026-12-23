@@ -2,23 +2,23 @@
   "acme": {
     "checked_in_since_opening": 162193,
     "checkins_first": "2026-06-22",
-    "checkins_last": "2026-12-20",
+    "checkins_last": "2026-12-23",
     "checkins_unparseable_dates": 0,
-    "fetched_at": "2026-12-22T11:06:43+00:00",
+    "fetched_at": "2026-12-23T11:06:23+00:00",
     "origin_months": 7
   },
   "air_quality": {
-    "airnow_days": 261,
+    "airnow_days": 262,
     "aqs_through": "2026-03-31",
-    "fetched_at": "2026-12-22T12:30:36+00:00",
-    "latest": "2026-12-21"
+    "fetched_at": "2026-12-23T12:30:55+00:00",
+    "latest": "2026-12-22"
   },
   "airports": {
     "annual_years": [
       2005,
       2025
     ],
-    "fetched_at": "2026-12-22T11:12:42+00:00",
+    "fetched_at": "2026-12-23T11:12:44+00:00",
     "monthly_latest": "2026-09"
   },
   "bts_airports_annual": {
@@ -29,13 +29,13 @@
     ]
   },
   "bts_border_monthly": {
-    "fetched_at": "2026-12-22T11:11:33+00:00",
+    "fetched_at": "2026-12-23T11:11:31+00:00",
     "latest_month": "2026-10",
     "rows": 6695
   },
   "census_msrs": {
-    "fetched_at": "2026-12-22T12:30:31+00:00",
-    "latest": "2026-08",
+    "fetched_at": "2026-12-23T12:30:48+00:00",
+    "latest": "2026-09",
     "states": [
       "ND",
       "SD",
@@ -46,7 +46,7 @@
     ]
   },
   "ces": {
-    "fetched_at": "2026-12-22T12:30:30+00:00",
+    "fetched_at": "2026-12-23T12:30:48+00:00",
     "latest": "2026-11",
     "series": 8
   },
@@ -60,7 +60,7 @@
       "nd_oil_bbl_per_day",
       "nd_rig_count"
     ],
-    "fetched_at": "2026-12-22T12:30:47+00:00",
+    "fetched_at": "2026-12-23T12:31:10+00:00",
     "rows": 144
   },
   "db1b": {
@@ -70,7 +70,7 @@
       "FAR",
       "MOT"
     ],
-    "fetched_at": "2026-12-22T12:28:56+00:00",
+    "fetched_at": "2026-12-23T12:29:05+00:00",
     "latest": "2025Q2",
     "not_posted": [
       "2026Q1",
@@ -81,14 +81,14 @@
     "quarters_added": []
   },
   "interest": {
-    "fetched_at": "2026-12-22T12:30:42+00:00",
+    "fetched_at": "2026-12-23T12:31:02+00:00",
     "trends_rows": 339,
     "wiki_articles": 4,
     "wiki_latest": "2026-12"
   },
   "laus": {
     "counties": 14,
-    "fetched_at": "2026-12-22T12:30:21+00:00",
+    "fetched_at": "2026-12-23T12:30:36+00:00",
     "latest": "2026-10",
     "rows": 1974
   },
@@ -102,7 +102,7 @@
     "visitors_ytd": 204813
   },
   "mt_itrr": {
-    "fetched_at": "2026-12-22T12:29:40+00:00",
+    "fetched_at": "2026-12-23T12:29:53+00:00",
     "survey_n": 46809,
     "survey_years": [
       2021,
@@ -125,7 +125,7 @@
       "Watford City"
     ],
     "failed": [],
-    "fetched_at": "2026-12-22T12:29:34+00:00",
+    "fetched_at": "2026-12-23T12:29:47+00:00",
     "latest_payment": "2026-12-21",
     "rows": 1598
   },
@@ -136,7 +136,7 @@
       2024,
       2025
     ],
-    "fetched_at": "2026-12-22T12:30:29+00:00",
+    "fetched_at": "2026-12-23T12:30:46+00:00",
     "years": "2020\u20132025"
   },
   "nd_taxable_sales_quarterly": {
@@ -146,14 +146,14 @@
     "rows": 1650
   },
   "ndac": {
-    "fetched_at": "2026-12-22T11:12:47+00:00",
+    "fetched_at": "2026-12-23T11:12:54+00:00",
     "latest": "2026-11",
     "months": 126,
     "reports_ingested": []
   },
   "nddot_atr_monthly": {
     "fetched": [],
-    "fetched_at": "2026-12-22T11:13:04+00:00",
+    "fetched_at": "2026-12-23T11:13:12+00:00",
     "latest_month": "2025-12",
     "missing_reports": [
       "January2026",
@@ -206,7 +206,7 @@
     "parks": 12
   },
   "nps_vse": {
-    "fetched_at": "2026-12-22T11:11:30+00:00",
+    "fetched_at": "2026-12-23T11:11:28+00:00",
     "latest_year": {},
     "parks": 12
   },
@@ -215,12 +215,12 @@
       "2026-10:p",
       "2026-11:p"
     ],
-    "fetched_at": "2026-12-22T12:30:54+00:00",
+    "fetched_at": "2026-12-23T12:31:17+00:00",
     "latest": "2026-11",
     "not_found": []
   },
   "orsa": {
-    "fetched_at": "2026-12-22T12:30:55+00:00",
+    "fetched_at": "2026-12-23T12:31:19+00:00",
     "latest": "2025",
     "years": [
       2023,
@@ -229,12 +229,12 @@
     ]
   },
   "population": {
-    "fetched_at": "2026-12-22T12:30:56+00:00",
+    "fetched_at": "2026-12-23T12:31:20+00:00",
     "latest": "2025",
     "rows": 3195
   },
   "qcew_county_quarterly": {
-    "fetched_at": "2026-12-22T12:30:20+00:00",
+    "fetched_at": "2026-12-23T12:30:34+00:00",
     "latest_quarter": "2026 Q2",
     "missing": [],
     "rows": 3164
@@ -251,7 +251,7 @@
       "Roundup Group Horse Camp",
       "Sather Lake Campground"
     ],
-    "fetched_at": "2026-12-22T12:30:36+00:00",
+    "fetched_at": "2026-12-23T12:30:55+00:00",
     "fiscal_years": [
       2020,
       2021,
@@ -263,17 +263,17 @@
   },
   "sd_tourism": {
     "failed": [],
-    "fetched_at": "2026-12-22T12:30:49+00:00",
+    "fetched_at": "2026-12-23T12:31:11+00:00",
     "latest": "2026-10",
     "months": 81
   },
   "statcan": {
-    "fetched_at": "2026-12-22T12:30:52+00:00",
+    "fetched_at": "2026-12-23T12:31:14+00:00",
     "latest": "2026-10",
     "rows": 1704
   },
   "tmas": {
-    "fetched_at": "2026-12-22T12:28:53+00:00",
+    "fetched_at": "2026-12-23T12:29:02+00:00",
     "latest": "2025-12-31",
     "months_added": [],
     "not_posted": [],
@@ -289,7 +289,7 @@
   },
   "wy_county_travel_impacts": {
     "counties": 23,
-    "fetched_at": "2026-12-22T12:30:18+00:00",
+    "fetched_at": "2026-12-23T12:30:32+00:00",
     "rows": 253,
     "years": [
       2015,
@@ -297,7 +297,7 @@
     ]
   },
   "wy_lodging": {
-    "fetched_at": "2026-12-22T12:30:50+00:00",
+    "fetched_at": "2026-12-23T12:31:13+00:00",
     "latest": "FY2026",
     "link": "https://drive.google.com/uc?export=download&id=1vF-DIFA9WNcSjreQ9IxcNxJaibRJNqN5"
   }

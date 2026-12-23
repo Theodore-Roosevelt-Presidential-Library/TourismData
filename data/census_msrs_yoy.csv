@@ -91,6 +91,7 @@ MN,441,Motor vehicle & parts,2026,5,1.1
 MN,441,Motor vehicle & parts,2026,6,7.9
 MN,441,Motor vehicle & parts,2026,7,1.2
 MN,441,Motor vehicle & parts,2026,8,0.7
+MN,441,Motor vehicle & parts,2026,9,0.9
 MN,445,Food & beverage stores,2019,1,3.5
 MN,445,Food & beverage stores,2019,2,-0.4
 MN,445,Food & beverage stores,2019,3,4.2
@@ -183,6 +184,7 @@ MN,445,Food & beverage stores,2026,5,0.7
 MN,445,Food & beverage stores,2026,6,0.7
 MN,445,Food & beverage stores,2026,7,0.8
 MN,445,Food & beverage stores,2026,8,-0.8
+MN,445,Food & beverage stores,2026,9,1.8
 MN,447,Gasoline stations,2019,1,-3.4
 MN,447,Gasoline stations,2019,2,-3.4
 MN,447,Gasoline stations,2019,3,3.9
@@ -275,6 +277,7 @@ MN,447,Gasoline stations,2026,5,28.7
 MN,447,Gasoline stations,2026,6,20.1
 MN,447,Gasoline stations,2026,7,18.8
 MN,447,Gasoline stations,2026,8,19.1
+MN,447,Gasoline stations,2026,9,31.5
 MN,448,Clothing,2019,1,2.5
 MN,448,Clothing,2019,2,-9.7
 MN,448,Clothing,2019,3,0.6
@@ -366,6 +369,7 @@ MN,448,Clothing,2026,5,4.6
 MN,448,Clothing,2026,6,3.5
 MN,448,Clothing,2026,7,3.6
 MN,448,Clothing,2026,8,0.7
+MN,448,Clothing,2026,9,3.0
 MN,452,General merchandise,2019,1,2.0
 MN,452,General merchandise,2019,2,-4.6
 MN,452,General merchandise,2019,3,4.7
@@ -457,6 +461,7 @@ MN,452,General merchandise,2026,5,7.9
 MN,452,General merchandise,2026,6,2.6
 MN,452,General merchandise,2026,7,14.1
 MN,452,General merchandise,2026,8,0.1
+MN,452,General merchandise,2026,9,9.6
 MN,453,Miscellaneous store retailers,2019,1,-1.0
 MN,453,Miscellaneous store retailers,2019,2,-2.0
 MN,453,Miscellaneous store retailers,2019,3,0.9
@@ -549,6 +554,7 @@ MN,453,Miscellaneous store retailers,2026,5,8.7
 MN,453,Miscellaneous store retailers,2026,6,12.1
 MN,453,Miscellaneous store retailers,2026,7,8.6
 MN,453,Miscellaneous store retailers,2026,8,14.4
+MN,453,Miscellaneous store retailers,2026,9,9.7
 MN,TOTAL,Total retail,2019,1,1.8
 MN,TOTAL,Total retail,2019,2,-0.2
 MN,TOTAL,Total retail,2019,3,2.4
@@ -641,6 +647,7 @@ MN,TOTAL,Total retail,2026,5,6.1
 MN,TOTAL,Total retail,2026,6,6.6
 MN,TOTAL,Total retail,2026,7,5.8
 MN,TOTAL,Total retail,2026,8,3.6
+MN,TOTAL,Total retail,2026,9,7.7
 MT,441,Motor vehicle & parts,2019,1,0.1
 MT,441,Motor vehicle & parts,2019,2,2.5
 MT,441,Motor vehicle & parts,2019,3,2.5
@@ -733,6 +740,7 @@ MT,441,Motor vehicle & parts,2026,5,1.7
 MT,441,Motor vehicle & parts,2026,6,8.7
 MT,441,Motor vehicle & parts,2026,7,2.6
 MT,441,Motor vehicle & parts,2026,8,2.5
+MT,441,Motor vehicle & parts,2026,9,3.4
 MT,445,Food & beverage stores,2019,1,3.1
 MT,445,Food & beverage stores,2019,2,-0.5
 MT,445,Food & beverage stores,2019,3,0.1
@@ -825,6 +833,7 @@ MT,445,Food & beverage stores,2026,5,3.4
 MT,445,Food & beverage stores,2026,6,2.6
 MT,445,Food & beverage stores,2026,7,2.8
 MT,445,Food & beverage stores,2026,8,0.8
+MT,445,Food & beverage stores,2026,9,3.1
 MT,447,Gasoline stations,2019,1,-9.0
 MT,447,Gasoline stations,2019,2,-9.6
 MT,447,Gasoline stations,2019,3,-2.8
@@ -916,6 +925,7 @@ MT,447,Gasoline stations,2026,5,25.8
 MT,447,Gasoline stations,2026,6,19.7
 MT,447,Gasoline stations,2026,7,19.6
 MT,447,Gasoline stations,2026,8,20.6
+MT,447,Gasoline stations,2026,9,38.0
 MT,448,Clothing,2019,1,3.0
 MT,448,Clothing,2019,2,-1.7
 MT,448,Clothing,2019,3,3.0
@@ -1007,6 +1017,7 @@ MT,448,Clothing,2026,5,6.3
 MT,448,Clothing,2026,6,2.3
 MT,448,Clothing,2026,7,4.7
 MT,448,Clothing,2026,8,1.8
+MT,448,Clothing,2026,9,2.3
 MT,452,General merchandise,2019,1,7.8
 MT,452,General merchandise,2019,2,-1.0
 MT,452,General merchandise,2019,3,4.0
@@ -1096,6 +1107,7 @@ MT,452,General merchandise,2026,5,6.1
 MT,452,General merchandise,2026,6,-2.0
 MT,452,General merchandise,2026,7,9.1
 MT,452,General merchandise,2026,8,6.9
+MT,452,General merchandise,2026,9,9.1
 MT,453,Miscellaneous store retailers,2019,1,-4.1
 MT,453,Miscellaneous store retailers,2019,2,2.5
 MT,453,Miscellaneous store retailers,2019,3,6.7
@@ -1182,6 +1194,7 @@ MT,453,Miscellaneous store retailers,2026,5,-0.3
 MT,453,Miscellaneous store retailers,2026,6,17.3
 MT,453,Miscellaneous store retailers,2026,7,12.4
 MT,453,Miscellaneous store retailers,2026,8,17.1
+MT,453,Miscellaneous store retailers,2026,9,9.1
 MT,TOTAL,Total retail,2019,1,1.1
 MT,TOTAL,Total retail,2019,2,-1.2
 MT,TOTAL,Total retail,2019,3,0.7
@@ -1274,6 +1287,7 @@ MT,TOTAL,Total retail,2026,5,6.1
 MT,TOTAL,Total retail,2026,6,7.5
 MT,TOTAL,Total retail,2026,7,6.8
 MT,TOTAL,Total retail,2026,8,6.7
+MT,TOTAL,Total retail,2026,9,10.1
 ND,441,Motor vehicle & parts,2019,1,-1.4
 ND,441,Motor vehicle & parts,2019,2,-0.1
 ND,441,Motor vehicle & parts,2019,3,-1.5
@@ -1366,6 +1380,7 @@ ND,441,Motor vehicle & parts,2026,5,1.8
 ND,441,Motor vehicle & parts,2026,6,9.1
 ND,441,Motor vehicle & parts,2026,7,0.2
 ND,441,Motor vehicle & parts,2026,8,1.5
+ND,441,Motor vehicle & parts,2026,9,1.1
 ND,445,Food & beverage stores,2019,1,15.0
 ND,445,Food & beverage stores,2019,2,6.8
 ND,445,Food & beverage stores,2019,3,12.6
@@ -1458,6 +1473,7 @@ ND,445,Food & beverage stores,2026,5,1.5
 ND,445,Food & beverage stores,2026,6,2.8
 ND,445,Food & beverage stores,2026,7,2.2
 ND,445,Food & beverage stores,2026,8,3.7
+ND,445,Food & beverage stores,2026,9,5.2
 ND,447,Gasoline stations,2019,1,-8.7
 ND,447,Gasoline stations,2019,2,-8.4
 ND,447,Gasoline stations,2019,3,-5.8
@@ -1549,6 +1565,7 @@ ND,447,Gasoline stations,2026,5,17.3
 ND,447,Gasoline stations,2026,6,15.1
 ND,447,Gasoline stations,2026,7,22.0
 ND,447,Gasoline stations,2026,8,22.1
+ND,447,Gasoline stations,2026,9,30.8
 ND,448,Clothing,2019,1,3.0
 ND,448,Clothing,2019,2,-3.8
 ND,448,Clothing,2019,3,3.0
@@ -1637,6 +1654,7 @@ ND,448,Clothing,2026,5,6.1
 ND,448,Clothing,2026,6,3.6
 ND,448,Clothing,2026,7,5.1
 ND,448,Clothing,2026,8,1.5
+ND,448,Clothing,2026,9,2.9
 ND,452,General merchandise,2019,1,6.2
 ND,452,General merchandise,2019,2,-3.3
 ND,452,General merchandise,2019,3,7.1
@@ -1728,6 +1746,7 @@ ND,452,General merchandise,2026,5,1.5
 ND,452,General merchandise,2026,6,-5.3
 ND,452,General merchandise,2026,7,3.9
 ND,452,General merchandise,2026,8,4.1
+ND,452,General merchandise,2026,9,7.8
 ND,453,Miscellaneous store retailers,2019,1,-11.7
 ND,453,Miscellaneous store retailers,2019,2,-3.6
 ND,453,Miscellaneous store retailers,2019,3,5.3
@@ -1818,6 +1837,7 @@ ND,453,Miscellaneous store retailers,2026,5,10.0
 ND,453,Miscellaneous store retailers,2026,6,14.9
 ND,453,Miscellaneous store retailers,2026,7,11.6
 ND,453,Miscellaneous store retailers,2026,8,16.7
+ND,453,Miscellaneous store retailers,2026,9,11.3
 ND,TOTAL,Total retail,2019,1,1.2
 ND,TOTAL,Total retail,2019,2,-0.9
 ND,TOTAL,Total retail,2019,3,1.0
@@ -1910,6 +1930,7 @@ ND,TOTAL,Total retail,2026,5,5.1
 ND,TOTAL,Total retail,2026,6,7.0
 ND,TOTAL,Total retail,2026,7,6.3
 ND,TOTAL,Total retail,2026,8,7.0
+ND,TOTAL,Total retail,2026,9,9.2
 SD,441,Motor vehicle & parts,2019,1,-3.0
 SD,441,Motor vehicle & parts,2019,2,-2.0
 SD,441,Motor vehicle & parts,2019,3,-2.9
@@ -2002,6 +2023,7 @@ SD,441,Motor vehicle & parts,2026,5,2.9
 SD,441,Motor vehicle & parts,2026,6,10.1
 SD,441,Motor vehicle & parts,2026,7,2.8
 SD,441,Motor vehicle & parts,2026,8,2.3
+SD,441,Motor vehicle & parts,2026,9,3.0
 SD,445,Food & beverage stores,2019,1,5.7
 SD,445,Food & beverage stores,2019,2,1.5
 SD,445,Food & beverage stores,2019,3,1.9
@@ -2094,6 +2116,7 @@ SD,445,Food & beverage stores,2026,5,3.8
 SD,445,Food & beverage stores,2026,6,2.0
 SD,445,Food & beverage stores,2026,7,2.7
 SD,445,Food & beverage stores,2026,8,2.3
+SD,445,Food & beverage stores,2026,9,4.1
 SD,447,Gasoline stations,2019,1,6.4
 SD,447,Gasoline stations,2019,2,-2.4
 SD,447,Gasoline stations,2019,3,7.1
@@ -2186,6 +2209,7 @@ SD,447,Gasoline stations,2026,5,22.8
 SD,447,Gasoline stations,2026,6,15.0
 SD,447,Gasoline stations,2026,7,14.9
 SD,447,Gasoline stations,2026,8,14.1
+SD,447,Gasoline stations,2026,9,27.5
 SD,448,Clothing,2019,1,0.7
 SD,448,Clothing,2019,2,-4.3
 SD,448,Clothing,2019,3,1.3
@@ -2273,6 +2297,7 @@ SD,448,Clothing,2026,5,5.7
 SD,448,Clothing,2026,6,3.0
 SD,448,Clothing,2026,7,5.8
 SD,448,Clothing,2026,8,0.6
+SD,448,Clothing,2026,9,0.3
 SD,452,General merchandise,2019,1,5.8
 SD,452,General merchandise,2019,2,-2.4
 SD,452,General merchandise,2019,3,6.0
@@ -2364,6 +2389,7 @@ SD,452,General merchandise,2026,5,0.1
 SD,452,General merchandise,2026,6,-7.0
 SD,452,General merchandise,2026,7,3.6
 SD,452,General merchandise,2026,8,3.7
+SD,452,General merchandise,2026,9,8.6
 SD,453,Miscellaneous store retailers,2019,1,-3.6
 SD,453,Miscellaneous store retailers,2019,2,2.7
 SD,453,Miscellaneous store retailers,2019,3,13.8
@@ -2455,6 +2481,7 @@ SD,453,Miscellaneous store retailers,2026,5,13.1
 SD,453,Miscellaneous store retailers,2026,6,14.8
 SD,453,Miscellaneous store retailers,2026,7,9.5
 SD,453,Miscellaneous store retailers,2026,8,20.2
+SD,453,Miscellaneous store retailers,2026,9,11.3
 SD,TOTAL,Total retail,2019,1,3.5
 SD,TOTAL,Total retail,2019,2,-0.8
 SD,TOTAL,Total retail,2019,3,1.5
@@ -2547,6 +2574,7 @@ SD,TOTAL,Total retail,2026,5,6.1
 SD,TOTAL,Total retail,2026,6,6.0
 SD,TOTAL,Total retail,2026,7,5.0
 SD,TOTAL,Total retail,2026,8,6.9
+SD,TOTAL,Total retail,2026,9,11.2
 USA,441,Motor vehicle & parts,2019,1,1.4
 USA,441,Motor vehicle & parts,2019,2,1.7
 USA,441,Motor vehicle & parts,2019,3,2.0
@@ -2639,6 +2667,7 @@ USA,441,Motor vehicle & parts,2026,5,1.9
 USA,441,Motor vehicle & parts,2026,6,8.8
 USA,441,Motor vehicle & parts,2026,7,2.4
 USA,441,Motor vehicle & parts,2026,8,2.2
+USA,441,Motor vehicle & parts,2026,9,2.8
 USA,445,Food & beverage stores,2019,1,4.4
 USA,445,Food & beverage stores,2019,2,1.1
 USA,445,Food & beverage stores,2019,3,0.0
@@ -2731,6 +2760,7 @@ USA,445,Food & beverage stores,2026,5,1.7
 USA,445,Food & beverage stores,2026,6,1.2
 USA,445,Food & beverage stores,2026,7,1.1
 USA,445,Food & beverage stores,2026,8,-0.7
+USA,445,Food & beverage stores,2026,9,2.2
 USA,447,Gasoline stations,2019,1,-6.5
 USA,447,Gasoline stations,2019,2,-3.8
 USA,447,Gasoline stations,2019,3,-0.3
@@ -2823,6 +2853,7 @@ USA,447,Gasoline stations,2026,5,25.7
 USA,447,Gasoline stations,2026,6,19.7
 USA,447,Gasoline stations,2026,7,17.4
 USA,447,Gasoline stations,2026,8,20.1
+USA,447,Gasoline stations,2026,9,27.5
 USA,448,Clothing,2019,1,1.6
 USA,448,Clothing,2019,2,-3.3
 USA,448,Clothing,2019,3,-1.4
@@ -2915,6 +2946,7 @@ USA,448,Clothing,2026,5,4.6
 USA,448,Clothing,2026,6,5.1
 USA,448,Clothing,2026,7,4.5
 USA,448,Clothing,2026,8,3.3
+USA,448,Clothing,2026,9,5.4
 USA,452,General merchandise,2019,1,3.2
 USA,452,General merchandise,2019,2,1.0
 USA,452,General merchandise,2019,3,0.9
@@ -3007,6 +3039,7 @@ USA,452,General merchandise,2026,5,4.6
 USA,452,General merchandise,2026,6,2.8
 USA,452,General merchandise,2026,7,4.5
 USA,452,General merchandise,2026,8,2.9
+USA,452,General merchandise,2026,9,5.6
 USA,453,Miscellaneous store retailers,2019,1,-2.6
 USA,453,Miscellaneous store retailers,2019,2,-2.2
 USA,453,Miscellaneous store retailers,2019,3,-1.7
@@ -3099,6 +3132,7 @@ USA,453,Miscellaneous store retailers,2026,5,8.1
 USA,453,Miscellaneous store retailers,2026,6,12.6
 USA,453,Miscellaneous store retailers,2026,7,9.8
 USA,453,Miscellaneous store retailers,2026,8,17.0
+USA,453,Miscellaneous store retailers,2026,9,9.8
 USA,TOTAL,Total retail,2019,1,2.0
 USA,TOTAL,Total retail,2019,2,0.4
 USA,TOTAL,Total retail,2019,3,0.5
@@ -3191,6 +3225,7 @@ USA,TOTAL,Total retail,2026,5,4.9
 USA,TOTAL,Total retail,2026,6,6.9
 USA,TOTAL,Total retail,2026,7,4.4
 USA,TOTAL,Total retail,2026,8,4.4
+USA,TOTAL,Total retail,2026,9,6.4
 WY,441,Motor vehicle & parts,2019,1,0.9
 WY,441,Motor vehicle & parts,2019,2,0.0
 WY,441,Motor vehicle & parts,2019,3,1.5
@@ -3283,6 +3318,7 @@ WY,441,Motor vehicle & parts,2026,5,0.5
 WY,441,Motor vehicle & parts,2026,6,9.7
 WY,441,Motor vehicle & parts,2026,7,1.9
 WY,441,Motor vehicle & parts,2026,8,3.3
+WY,441,Motor vehicle & parts,2026,9,2.2
 WY,445,Food & beverage stores,2019,1,3.8
 WY,445,Food & beverage stores,2019,2,0.6
 WY,445,Food & beverage stores,2019,3,3.3
@@ -3375,6 +3411,7 @@ WY,445,Food & beverage stores,2026,5,3.9
 WY,445,Food & beverage stores,2026,6,2.7
 WY,445,Food & beverage stores,2026,7,2.7
 WY,445,Food & beverage stores,2026,8,0.3
+WY,445,Food & beverage stores,2026,9,3.5
 WY,447,Gasoline stations,2019,1,-14.0
 WY,447,Gasoline stations,2019,2,-4.3
 WY,447,Gasoline stations,2019,3,-1.9
@@ -3462,6 +3499,7 @@ WY,447,Gasoline stations,2026,5,15.6
 WY,447,Gasoline stations,2026,6,8.9
 WY,447,Gasoline stations,2026,7,11.2
 WY,447,Gasoline stations,2026,8,15.4
+WY,447,Gasoline stations,2026,9,11.7
 WY,448,Clothing,2019,1,-3.8
 WY,448,Clothing,2019,2,-16.7
 WY,448,Clothing,2019,3,-14.1
@@ -3518,6 +3556,7 @@ WY,448,Clothing,2026,3,-19.5
 WY,448,Clothing,2026,6,-23.7
 WY,448,Clothing,2026,7,1.6
 WY,448,Clothing,2026,8,-16.0
+WY,448,Clothing,2026,9,-14.3
 WY,452,General merchandise,2019,1,6.7
 WY,452,General merchandise,2019,2,0.5
 WY,452,General merchandise,2019,3,3.8
@@ -3609,6 +3648,7 @@ WY,452,General merchandise,2026,5,-2.2
 WY,452,General merchandise,2026,6,-7.9
 WY,452,General merchandise,2026,7,1.2
 WY,452,General merchandise,2026,8,0.1
+WY,452,General merchandise,2026,9,4.5
 WY,453,Miscellaneous store retailers,2019,1,-10.0
 WY,453,Miscellaneous store retailers,2019,2,-10.0
 WY,453,Miscellaneous store retailers,2019,3,-2.7
@@ -3677,6 +3717,7 @@ WY,453,Miscellaneous store retailers,2026,5,15.0
 WY,453,Miscellaneous store retailers,2026,6,17.5
 WY,453,Miscellaneous store retailers,2026,7,8.7
 WY,453,Miscellaneous store retailers,2026,8,17.4
+WY,453,Miscellaneous store retailers,2026,9,16.2
 WY,TOTAL,Total retail,2019,1,0.1
 WY,TOTAL,Total retail,2019,2,-2.6
 WY,TOTAL,Total retail,2019,3,-2.4
@@ -3769,3 +3810,4 @@ WY,TOTAL,Total retail,2026,5,-2.1
 WY,TOTAL,Total retail,2026,6,2.4
 WY,TOTAL,Total retail,2026,7,4.9
 WY,TOTAL,Total retail,2026,8,4.6
+WY,TOTAL,Total retail,2026,9,5.2
