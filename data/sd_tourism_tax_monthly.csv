@@ -10719,3 +10719,151 @@ year,month,county,sic,category,taxable_sales,tax_due
 2026,10,Walworth,7999,"Amusement and Recreation Services, NEC",31825.0,477.38
 2026,10,Yankton,5999,"Misc. Retail Stores, NEC",5414.44,81.21
 2026,10,Yankton,7011,Hotels & Motels,1233205.79,18498.1
+2026,11,Aurora,7999,"Amusement and Recreation Services, NEC",226431.46,3396.47
+2026,11,Beadle,5999,"Misc. Retail Stores, NEC",12601.02,189.03
+2026,11,Beadle,7011,Hotels & Motels,593107.86,8896.63
+2026,11,Brookings,5999,"Misc. Retail Stores, NEC",21413.94,321.22
+2026,11,Brookings,7011,Hotels & Motels,1485345.3,22280.2
+2026,11,Brookings,7999,"Amusement and Recreation Services, NEC",34696.9,520.46
+2026,11,Brown,5947,"Gift, Novelty, & Souvenir Shops",4874.57,73.12
+2026,11,Brown,5999,"Misc. Retail Stores, NEC",3662.17,54.95
+2026,11,Brown,7011,Hotels & Motels,2805268.99,42079.05
+2026,11,Brown,7999,"Amusement and Recreation Services, NEC",88316.03,1324.74
+2026,11,Brule,5947,"Gift, Novelty, & Souvenir Shops",40008.0,600.13
+2026,11,Brule,7011,Hotels & Motels,1166213.21,17493.21
+2026,11,Brule,7032,Sporting & Recreational Camps,897011.32,13455.18
+2026,11,Brule,7033,Trailer Parks & Campsites,30336.59,455.05
+2026,11,Brule,7999,"Amusement and Recreation Services, NEC",88320.15,1324.81
+2026,11,Butte,5999,"Misc. Retail Stores, NEC",3496.0,52.45
+2026,11,Butte,7011,Hotels & Motels,300246.25,4503.7
+2026,11,Butte,7033,Trailer Parks & Campsites,12156.82,182.35
+2026,11,Campbell,7011,Hotels & Motels,7294.65,109.43
+2026,11,Charles Mix,5999,"Misc. Retail Stores, NEC",30193.43,452.9
+2026,11,Charles Mix,7011,Hotels & Motels,331270.05,4969.06
+2026,11,Charles Mix,7032,Sporting & Recreational Camps,545671.79,8185.08
+2026,11,Clay,5999,"Misc. Retail Stores, NEC",2523.5,37.86
+2026,11,Clay,7011,Hotels & Motels,370515.76,5557.73
+2026,11,Codington,5812,Eating Places,66440.19,996.6
+2026,11,Codington,5947,"Gift, Novelty, & Souvenir Shops",109386.09,1640.79
+2026,11,Codington,5999,"Misc. Retail Stores, NEC",5064.92,75.98
+2026,11,Codington,7011,Hotels & Motels,1734275.2,26014.12
+2026,11,Custer,5947,"Gift, Novelty, & Souvenir Shops",198159.57,2972.39
+2026,11,Custer,5999,"Misc. Retail Stores, NEC",1443.0,21.65
+2026,11,Custer,7011,Hotels & Motels,2023770.23,30356.57
+2026,11,Custer,7033,Trailer Parks & Campsites,551957.58,8279.37
+2026,11,Custer,7999,"Amusement and Recreation Services, NEC",52356.53,785.35
+2026,11,Davison,5999,"Misc. Retail Stores, NEC",17417.49,261.27
+2026,11,Davison,7011,Hotels & Motels,2326266.62,34893.98
+2026,11,Davison,7033,Trailer Parks & Campsites,6285.19,94.28
+2026,11,Davison,7999,"Amusement and Recreation Services, NEC",76868.37,1153.03
+2026,11,Day,7011,Hotels & Motels,391874.33,5878.12
+2026,11,Day,7999,"Amusement and Recreation Services, NEC",67343.91,1010.16
+2026,11,Edmunds,7011,Hotels & Motels,119643.18,1794.65
+2026,11,Fall River,5999,"Misc. Retail Stores, NEC",3392.73,50.91
+2026,11,Fall River,7011,Hotels & Motels,573650.03,8604.76
+2026,11,Fall River,7033,Trailer Parks & Campsites,69334.92,1040.02
+2026,11,Grant,7011,Hotels & Motels,241296.17,3619.45
+2026,11,Gregory,5999,"Misc. Retail Stores, NEC",11382.0,170.73
+2026,11,Gregory,7011,Hotels & Motels,215513.57,3232.7
+2026,11,Gregory,7032,Sporting & Recreational Camps,2044676.04,30670.14
+2026,11,Haakon,7011,Hotels & Motels,156035.63,2340.53
+2026,11,Hamlin,5999,"Misc. Retail Stores, NEC",56825.58,852.4
+2026,11,Hand,7011,Hotels & Motels,81868.71,1228.04
+2026,11,Hand,7032,Sporting & Recreational Camps,218449.93,3276.75
+2026,11,Hughes,5999,"Misc. Retail Stores, NEC",2174.83,32.63
+2026,11,Hughes,7011,Hotels & Motels,1537004.11,23055.05
+2026,11,Hughes,7514,Passenger Car Rental,108052.94,1620.79
+2026,11,Hughes,7999,"Amusement and Recreation Services, NEC",195604.07,2934.06
+2026,11,Hyde,7011,Hotels & Motels,19024.65,285.37
+2026,11,Jackson,7011,Hotels & Motels,79915.97,1198.73
+2026,11,Jerauld,7999,"Amusement and Recreation Services, NEC",690339.23,10355.1
+2026,11,Jones,7011,Hotels & Motels,324056.37,4860.85
+2026,11,Jones,7999,"Amusement and Recreation Services, NEC",252157.02,3782.36
+2026,11,Kingsbury,5999,"Misc. Retail Stores, NEC",734.0,11.02
+2026,11,Kingsbury,7011,Hotels & Motels,81658.85,1224.89
+2026,11,Kingsbury,7033,Trailer Parks & Campsites,11060.02,165.9
+2026,11,Kingsbury,7999,"Amusement and Recreation Services, NEC",9118.72,136.78
+2026,11,Lake,7011,Hotels & Motels,281038.0,4215.57
+2026,11,Lawrence,5812,Eating Places,58532.79,878.0
+2026,11,Lawrence,5813,Drinking Places,342788.62,5141.83
+2026,11,Lawrence,5947,"Gift, Novelty, & Souvenir Shops",218517.36,3277.76
+2026,11,Lawrence,5999,"Misc. Retail Stores, NEC",16835.59,252.56
+2026,11,Lawrence,6531,Real Estate Agents & Managers,278614.14,4179.21
+2026,11,Lawrence,7011,Hotels & Motels,6275448.83,94131.78
+2026,11,Lawrence,7032,Sporting & Recreational Camps,58908.87,883.63
+2026,11,Lawrence,7033,Trailer Parks & Campsites,176162.48,2642.45
+2026,11,Lawrence,7519,Utility Trailer Rental,92112.2,1381.69
+2026,11,Lawrence,7999,"Amusement and Recreation Services, NEC",1936146.31,29042.2
+2026,11,Lawrence,8412,Museums & Art Galleries,68776.47,1031.65
+2026,11,Lincoln,5812,Eating Places,73939.5,1109.09
+2026,11,Lincoln,5999,"Misc. Retail Stores, NEC",4594.95,68.94
+2026,11,Lincoln,7011,Hotels & Motels,653412.53,9801.19
+2026,11,Lincoln,7999,"Amusement and Recreation Services, NEC",623057.08,9345.85
+2026,11,Lyman,7011,Hotels & Motels,968012.59,14520.2
+2026,11,Lyman,7033,Trailer Parks & Campsites,32963.73,494.45
+2026,11,Lyman,7999,"Amusement and Recreation Services, NEC",602807.74,9042.11
+2026,11,Marshall,7011,Hotels & Motels,75295.98,1129.44
+2026,11,McCook,5999,"Misc. Retail Stores, NEC",22737.36,341.07
+2026,11,McCook,7011,Hotels & Motels,69641.64,1044.63
+2026,11,Meade,5999,"Misc. Retail Stores, NEC",23101.0,346.55
+2026,11,Meade,7011,Hotels & Motels,614844.58,9222.67
+2026,11,Meade,7033,Trailer Parks & Campsites,408422.51,6126.35
+2026,11,Meade,7997,Membership Sports & Recreation Clubs,53904.48,808.57
+2026,11,Meade,8699,"Membership Organizations, NEC",90288.13,1354.32
+2026,11,Miner,7011,Hotels & Motels,203869.0,3058.04
+2026,11,Minnehaha,5812,Eating Places,1153490.57,17302.38
+2026,11,Minnehaha,5813,Drinking Places,79526.87,1192.91
+2026,11,Minnehaha,5941,Sporting Goods & Bicycle Shops,476638.39,7149.58
+2026,11,Minnehaha,5947,"Gift, Novelty, & Souvenir Shops",49003.39,735.05
+2026,11,Minnehaha,5963,Direct Selling Establishments,14787.76,221.83
+2026,11,Minnehaha,5999,"Misc. Retail Stores, NEC",40648.21,609.86
+2026,11,Minnehaha,7011,Hotels & Motels,13581614.63,203724.25
+2026,11,Minnehaha,7033,Trailer Parks & Campsites,88349.58,1325.25
+2026,11,Minnehaha,7231,Beauty Shops,4541.79,68.12
+2026,11,Minnehaha,7359,"Equipment Rental & Leasing, NEC",44309.81,664.65
+2026,11,Minnehaha,7514,Passenger Car Rental,586764.39,8801.46
+2026,11,Minnehaha,7941,"Sports Clubs, Managers, & Promoters",394071.77,5911.08
+2026,11,Minnehaha,7992,Public Golf Courses,18158.61,272.38
+2026,11,Minnehaha,7997,Membership Sports & Recreation Clubs,26549.65,398.25
+2026,11,Minnehaha,7999,"Amusement and Recreation Services, NEC",2085620.44,31284.32
+2026,11,Minnehaha,8422,Botanical and Zoological Gardens,37185.49,557.78
+2026,11,Moody,971,"Hunting, Trapping, Game Propagation",122563.04,1838.45
+2026,11,Out of State,5961,Catalog & Mail-Order Houses,157969.29,2369.55
+2026,11,Out of State,5963,Direct Selling Establishments,11667.85,175.02
+2026,11,Out of State,5999,"Misc. Retail Stores, NEC",216013.49,3240.41
+2026,11,Out of State,7011,Hotels & Motels,6519692.79,97795.39
+2026,11,Out of State,7514,Passenger Car Rental,7071959.19,106079.39
+2026,11,Out of State,7922,Theatrical Producers & Services,219584.08,3293.77
+2026,11,Out of State,7999,"Amusement and Recreation Services, NEC",274711.08,4120.67
+2026,11,Pennington,4119,"Local Passenger Transportation, NEC",94460.83,1416.91
+2026,11,Pennington,4725,Tour Operators,25636.96,384.55
+2026,11,Pennington,5812,Eating Places,255770.03,3836.56
+2026,11,Pennington,5947,"Gift, Novelty, & Souvenir Shops",1548604.81,23229.09
+2026,11,Pennington,5963,Direct Selling Establishments,24717.34,370.77
+2026,11,Pennington,5999,"Misc. Retail Stores, NEC",84017.33,1260.38
+2026,11,Pennington,6531,Real Estate Agents & Managers,1225684.91,18385.27
+2026,11,Pennington,7011,Hotels & Motels,14887691.52,223315.4
+2026,11,Pennington,7033,Trailer Parks & Campsites,294870.58,4423.06
+2026,11,Pennington,7514,Passenger Car Rental,773439.95,11601.59
+2026,11,Pennington,7993,Coin-Operated Amusement Devices,166250.71,2493.76
+2026,11,Pennington,7996,Amusement Parks,389263.35,5838.96
+2026,11,Pennington,7997,Membership Sports & Recreation Clubs,8945.16,134.18
+2026,11,Pennington,7999,"Amusement and Recreation Services, NEC",2838378.46,42575.68
+2026,11,Pennington,8412,Museums & Art Galleries,78364.05,1175.46
+2026,11,Perkins,5999,"Misc. Retail Stores, NEC",487.0,7.32
+2026,11,Perkins,7011,Hotels & Motels,152150.64,2282.26
+2026,11,Potter,7011,Hotels & Motels,132682.52,1990.24
+2026,11,Potter,7999,"Amusement and Recreation Services, NEC",175022.74,2625.34
+2026,11,Roberts,7011,Hotels & Motels,144093.12,2161.4
+2026,11,Roberts,7033,Trailer Parks & Campsites,8981.57,134.72
+2026,11,Spink,5999,"Misc. Retail Stores, NEC",2001.0,30.03
+2026,11,Spink,7011,Hotels & Motels,460300.7,6904.51
+2026,11,Stanley,7011,Hotels & Motels,603954.62,9059.32
+2026,11,State total,TOTAL,All tourism classifications,116704811.73,1750573.79
+2026,11,Tripp,7011,Hotels & Motels,391318.09,5869.77
+2026,11,Tripp,7999,"Amusement and Recreation Services, NEC",154322.54,2314.84
+2026,11,Turner,5999,"Misc. Retail Stores, NEC",1074.0,16.11
+2026,11,Union,7011,Hotels & Motels,547013.68,8205.2
+2026,11,Walworth,7011,Hotels & Motels,231060.91,3465.93
+2026,11,Yankton,5999,"Misc. Retail Stores, NEC",6227.06,93.42
+2026,11,Yankton,7011,Hotels & Motels,1011099.98,15166.5
