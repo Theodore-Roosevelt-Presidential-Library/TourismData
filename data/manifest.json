@@ -2,23 +2,23 @@
   "acme": {
     "checked_in_since_opening": 162677,
     "checkins_first": "2026-06-22",
-    "checkins_last": "2026-12-24",
+    "checkins_last": "2026-12-26",
     "checkins_unparseable_dates": 0,
-    "fetched_at": "2026-12-25T11:05:55+00:00",
+    "fetched_at": "2026-12-26T11:05:26+00:00",
     "origin_months": 7
   },
   "air_quality": {
-    "airnow_days": 264,
+    "airnow_days": 265,
     "aqs_through": "2026-03-31",
-    "fetched_at": "2026-12-25T11:13:37+00:00",
-    "latest": "2026-12-24"
+    "fetched_at": "2026-12-26T11:13:22+00:00",
+    "latest": "2026-12-25"
   },
   "airports": {
     "annual_years": [
       2005,
       2025
     ],
-    "fetched_at": "2026-12-25T11:11:33+00:00",
+    "fetched_at": "2026-12-26T11:11:15+00:00",
     "monthly_latest": "2026-09"
   },
   "bts_airports_annual": {
@@ -29,12 +29,12 @@
     ]
   },
   "bts_border_monthly": {
-    "fetched_at": "2026-12-25T11:10:24+00:00",
+    "fetched_at": "2026-12-26T11:10:06+00:00",
     "latest_month": "2026-10",
     "rows": 6695
   },
   "census_msrs": {
-    "fetched_at": "2026-12-25T11:13:33+00:00",
+    "fetched_at": "2026-12-26T11:13:19+00:00",
     "latest": "2026-09",
     "states": [
       "ND",
@@ -46,7 +46,7 @@
     ]
   },
   "ces": {
-    "fetched_at": "2026-12-25T11:13:32+00:00",
+    "fetched_at": "2026-12-26T11:13:18+00:00",
     "latest": "2026-11",
     "series": 8
   },
@@ -60,7 +60,7 @@
       "nd_oil_bbl_per_day",
       "nd_rig_count"
     ],
-    "fetched_at": "2026-12-25T11:13:49+00:00",
+    "fetched_at": "2026-12-26T11:13:53+00:00",
     "rows": 144
   },
   "db1b": {
@@ -70,7 +70,7 @@
       "FAR",
       "MOT"
     ],
-    "fetched_at": "2026-12-25T11:12:01+00:00",
+    "fetched_at": "2026-12-26T11:11:42+00:00",
     "latest": "2025Q2",
     "not_posted": [
       "2026Q1",
@@ -81,14 +81,14 @@
     "quarters_added": []
   },
   "interest": {
-    "fetched_at": "2026-12-25T11:13:43+00:00",
+    "fetched_at": "2026-12-26T11:13:29+00:00",
     "trends_rows": 339,
     "wiki_articles": 4,
     "wiki_latest": "2026-12"
   },
   "laus": {
     "counties": 14,
-    "fetched_at": "2026-12-25T11:13:25+00:00",
+    "fetched_at": "2026-12-26T11:13:09+00:00",
     "latest": "2026-10",
     "rows": 1974
   },
@@ -102,7 +102,7 @@
     "visitors_ytd": 204813
   },
   "mt_itrr": {
-    "fetched_at": "2026-12-25T11:12:54+00:00",
+    "fetched_at": "2026-12-26T11:12:28+00:00",
     "survey_n": 46809,
     "survey_years": [
       2021,
@@ -125,7 +125,7 @@
       "Watford City"
     ],
     "failed": [],
-    "fetched_at": "2026-12-25T11:12:49+00:00",
+    "fetched_at": "2026-12-26T11:12:23+00:00",
     "latest_payment": "2026-12-21",
     "rows": 1598
   },
@@ -136,7 +136,7 @@
       2024,
       2025
     ],
-    "fetched_at": "2026-12-25T11:13:32+00:00",
+    "fetched_at": "2026-12-26T11:13:17+00:00",
     "years": "2020\u20132025"
   },
   "nd_taxable_sales_quarterly": {
@@ -146,14 +146,14 @@
     "rows": 1650
   },
   "ndac": {
-    "fetched_at": "2026-12-25T11:11:38+00:00",
+    "fetched_at": "2026-12-26T11:11:19+00:00",
     "latest": "2026-11",
     "months": 126,
     "reports_ingested": []
   },
   "nddot_atr_monthly": {
     "fetched": [],
-    "fetched_at": "2026-12-25T11:11:53+00:00",
+    "fetched_at": "2026-12-26T11:11:34+00:00",
     "latest_month": "2025-12",
     "missing_reports": [
       "January2026",
@@ -172,7 +172,7 @@
     "rows": 70
   },
   "nps_detail": {
-    "fetched_at": "2026-12-25T11:09:45+00:00",
+    "fetched_at": "2026-12-26T11:09:35+00:00",
     "overnight_latest_year": 2025,
     "painted_canyon_latest": "2026-10",
     "public_use_latest": "2026-11",
@@ -188,7 +188,7 @@
   },
   "nps_monthly": {
     "failed": [],
-    "fetched_at": "2026-12-25T11:09:38+00:00",
+    "fetched_at": "2026-12-26T11:09:27+00:00",
     "latest_month": {
       "BADL": "2026-11",
       "BICA": "2026-07",
@@ -206,7 +206,7 @@
     "parks": 12
   },
   "nps_vse": {
-    "fetched_at": "2026-12-25T11:10:21+00:00",
+    "fetched_at": "2026-12-26T11:09:41+00:00",
     "latest_year": {},
     "parks": 12
   },
@@ -215,12 +215,12 @@
       "2026-10:p",
       "2026-11:p"
     ],
-    "fetched_at": "2026-12-25T11:13:54+00:00",
+    "fetched_at": "2026-12-26T11:13:59+00:00",
     "latest": "2026-11",
     "not_found": []
   },
   "orsa": {
-    "fetched_at": "2026-12-25T11:13:55+00:00",
+    "fetched_at": "2026-12-26T11:14:00+00:00",
     "latest": "2025",
     "years": [
       2023,
@@ -229,12 +229,12 @@
     ]
   },
   "population": {
-    "fetched_at": "2026-12-25T11:13:56+00:00",
+    "fetched_at": "2026-12-26T11:14:00+00:00",
     "latest": "2025",
     "rows": 3195
   },
   "qcew_county_quarterly": {
-    "fetched_at": "2026-12-25T11:13:24+00:00",
+    "fetched_at": "2026-12-26T11:13:08+00:00",
     "latest_quarter": "2026 Q2",
     "missing": [],
     "rows": 3164
@@ -251,7 +251,7 @@
       "Roundup Group Horse Camp",
       "Sather Lake Campground"
     ],
-    "fetched_at": "2026-12-25T11:13:37+00:00",
+    "fetched_at": "2026-12-26T11:13:23+00:00",
     "fiscal_years": [
       2020,
       2021,
@@ -263,17 +263,17 @@
   },
   "sd_tourism": {
     "failed": [],
-    "fetched_at": "2026-12-25T11:13:50+00:00",
+    "fetched_at": "2026-12-26T11:13:55+00:00",
     "latest": "2026-11",
     "months": 82
   },
   "statcan": {
-    "fetched_at": "2026-12-25T11:13:53+00:00",
+    "fetched_at": "2026-12-26T11:13:57+00:00",
     "latest": "2026-10",
     "rows": 1704
   },
   "tmas": {
-    "fetched_at": "2026-12-25T11:11:59+00:00",
+    "fetched_at": "2026-12-26T11:11:40+00:00",
     "latest": "2025-12-31",
     "months_added": [],
     "not_posted": [
@@ -296,7 +296,7 @@
   },
   "wy_county_travel_impacts": {
     "counties": 23,
-    "fetched_at": "2026-12-25T11:13:22+00:00",
+    "fetched_at": "2026-12-26T11:13:07+00:00",
     "rows": 253,
     "years": [
       2015,
@@ -304,7 +304,7 @@
     ]
   },
   "wy_lodging": {
-    "fetched_at": "2026-12-25T11:13:51+00:00",
+    "fetched_at": "2026-12-26T11:13:56+00:00",
     "latest": "FY2026",
     "link": "https://drive.google.com/uc?export=download&id=1vF-DIFA9WNcSjreQ9IxcNxJaibRJNqN5"
   }
